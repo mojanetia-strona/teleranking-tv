@@ -1,44 +1,44 @@
 {
-  "data": "2026-11-23",
+  "data": "2026-11-30",
   "operatorzy": [
     {
-      "operator": "Orange",
+      "operator": "Vectra",
       "zmiany": [
-        "(opis AI) Strona Telewizja Orange (s9, sprawdzona 2026-11-23) podaje teraz wprost: Extra TV z Internetem mobilnym 5G dla domu to 179 kanałów (ze światłowodem 230). Zaktualizowano technologię OTT 5G, warunki Extra TV, warunki ogólne i dwa pytania FAQ oraz zamknięto punkt w „do_sprawdzenia” o rozbieżności 179 vs 128.",
-        "(opis AI) Strona Telewizja Orange wymienia też wariant „z abonamentem komórkowym”: ponad 40 kanałów, także poza domem w UE, na 3 urządzeniach. Orange nie podaje listy kanałów ani regulaminu tego wariantu, więc dodano go tylko do „do_sprawdzenia”, a nie jako pakiet.",
-        "(opis AI) Zaktualizowano punkt o CANAL+ Domo i Kuchnia w Pakiecie Optymalnym. Na stronie jest teraz komunikat, że od 15 października promocyjne udostępnianie się skończyło, ale starszy wpis nadal mówi o oglądaniu za darmo do końca roku. Orange nie rozstrzyga tego jednoznacznie.",
-        "(opis AI) Zaktualizowano daty sprawdzenia źródeł, które otwarto ponownie. Lista kanałów IPTV (01.09.2026), dokumenty Start TV i Extra TV (od 07.09.2026), regulaminy HBO/CANAL+/Polsat Sport Premium/Netflix/Amazon Prime (od 25.05.2026) oraz strony Netflix i HBO nie zmieniły się: kanały, ceny i zasady są takie same jak w poprzednich danych.",
-        "(opis AI) Nie udało się ponownie otworzyć stron swiatlowod-z-tv i telewizja/eleven (limit narzędzia). Dane z nich zostawiono bez zmian, a ich daty sprawdzenia nie zostały zmienione."
+        "(opis AI) Netflix (obecny klient): na vectra.pl/netflix pojawiła się oferta Black Weeks, czyli Plan Podstawowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez okresu zobowiązania. Cena stała 37 zł/mies. bez zmian. Zapisano to w uwadze, cenie i zasadach.",
+        "(opis AI) HBO Max (dodatek do TV): na vectra.pl/hbo-max pojawiła się oferta Black Weeks, czyli HBO + HBO Max Standardowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Ceny stałe (39,99 zł Standardowy, 49,99 zł Premium, aktywacja 5 zł) potwierdzone.",
+        "(opis AI) Apple TV (obecny klient): na vectra.pl/apple-tv pojawiła się oferta Black Weeks, czyli 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Cena stała 34,99 zł od 2. miesiąca bez zmian. Zaktualizowano też FAQ o Apple TV.",
+        "(opis AI) Disney+: strona (kopia z 16.11.2026) pokazuje nową ofertę tylko online: Internet do 600 Mb/s + 129 kanałów, 3 miesiące Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł w mies. 4-23, zobowiązanie 23 mies. Dopisano ją do ceny i zasad.",
+        "(opis AI) W do_sprawdzenia dodano: koniec Black Weeks (media podają 16-30.11.2026, oficjalna strona nie podaje daty), promocyjne ceny Disney+ i CANAL+ Super Sport z mediów (niepotwierdzone w oficjalnym źródle), rozbieżność w okresie zobowiązania Black Weeks oraz nowe regulaminy, których nie dało się wczytać. Odświeżono daty sprawdzenia źródeł.",
+        "(opis AI) Wykazy kanałów (IN01p v1.102 od 1.10.2026, IN16 v1.31) nadal są aktualnymi wersjami linkowanymi na stronach operatora. Pakiety i kanały bez zmian. Liczby kanałów na stronach oferty i Pakietów TV bez zmian."
       ],
       "do_sprawdzenia": [
-        "Strona Telewizja Orange (23.11.2026) wymienia też telewizję z abonamentem komórkowym: ponad 40 kanałów, także w UE, na 3 urządzeniach. Brak oficjalnej listy kanałów i regulaminu tego wariantu, więc nie ujęto go jako pakietu. Do potwierdzenia, czy to osobny produkt, czy część Start TV.",
-        "Dokument 'Informacje na temat oferty Extra TV' mówi o usłudze internetowej 'o prędkości do 300 Mb/s' jako warunku. Nie jest jasne, czy przy szybszym światłowodzie Extra TV wiąże się przez Start TV; do potwierdzenia u operatora.",
-        "Okres przechowywania nagrań Multinagrywarki: zasady usługi (od 2019) mówią 30 dni, poradnik Orange o dekoderze 7 dni od emisji.",
-        "Modele dekoderów 4K Duo i 4K Stream: wymienione na stronie oferty, brak oficjalnej specyfikacji (Android TV, Wi-Fi, dysk).",
-        "Maksymalna liczba odbiorników w Multiroomie (4) pochodzi z poradnika Orange, nie z regulaminu; brak aktualnego cennika/regulaminu Multiroomu.",
-        "Na liście kanałów przy części pozycji jest znacznik 'kanał niegwarantowany'; w pliku zaznaczono tylko kanały gwarantowane wg dokumentów ofertowych.",
-        "Liczby kanałów: operator podaje 47 (Start TV) i 230 (Start + Extra). PDF z listą kanałów (01.09.2026) ma 48 pozycji w Start TV (TVP3 ogólne + 16 regionalnych) i 181 w Extra TV, razem 229. Pole liczba_kanalow_hd liczone z PDF (HD + 4K).",
-        "Brak informacji o telewizji satelitarnej i DVB-T w aktualnej ofercie Orange.",
-        "Disney+, SkyShowtime, Polsat Box Go, Player: nie znaleziono oficjalnej oferty Orange (ani integracji w dekoderze).",
-        "Strona Telewizja Orange zawiera sprzeczne komunikaty o CANAL+ Domo / CANAL+ Kuchnia dla Pakietu Optymalnego (starszy wpis: odkodowane do końca roku; nowszy: od 15 października promocyjne udostępnianie zakończone) oraz akcję 'Dzień Klienta' (od 27 października ponad 30 odkodowanych kanałów); nie ujęto jako stałej oferty."
+        "Multiroom: maksymalna liczba dodatkowych dekoderów, czy kolejne dekodery mają ten sam pakiet, jakie modele - strona odsyła do formularza, brak danych w regulaminie (tylko definicja 'Gniazda Dodatkowego').",
+        "Nagrywanie w chmurze TV Smart: limit godzin niespójny (10 h vs 100 h na stronie dekoderów), czas przechowywania nieznany.",
+        "Super Film & Sport: dokładny skład (189/190/191 kanałów w różnych źródłach) - przypisanie kanałów w 'kanaly' wyprowadzone z opisu na vectra.pl/pakiety-tv (Platynowy + HBO + FilmBox+ + Sport na Ostro), nie z wykazu IN01p. Strona Pakietów Premium (30.11.2026) mówi też o serwisie Max w wariancie Premium w tym pakiecie - nie sprawdzono tego w cenniku ani regulaminie.",
+        "TV Smart: liczby kanałów w ofercie (41/81/125) nie zgadzają się z wykazem IN16 v1.31 (27/66/110) ani ze stroną vectra.pl/pakiety-tv z 30.11.2026 (27/61/104; HD 24?/58/90) - nie potwierdzono, skąd różnice.",
+        "Liczby kanałów HD w kablówce: strona vectra.pl/pakiety-tv (30.11.2026) podaje 33/59/105/135/156 HD (Stalowy/Srebrny/Złoty/Platynowy/Super Film&Sport), a w danych jest 35/60/109/143/160 (z wykazu EPG IN01 2.27). Nie rozstrzygnięto, które są aktualne.",
+        "TV Smart: czy wymaga internetu Vectry (regulamin telewizji pkt 5.2 dla dekodera Smart: tak; regulamin TV Smart: tylko min. 10/25 Mb/s) - niespójne.",
+        "Lista Smart TV (Samsung, LG, Android TV) obsługujących aplikację TV Smart GO - niepodana.",
+        "Kategorie i jakość kanałów przyjęto z wykazu EPG IN01 2.27 (kwiecień 2026); kanały spoza tego wykazu (np. FilmBox+, Echo24, kanały ukraińskie) skategoryzowano wg nazwy. Część kanałów SD w EPG może być nadawana w HD.",
+        "HBO w Złotym/Platynowym: strona oferty podaje HBO w cenie, ale wykaz IN01p traktuje HBO jako osobny pakiet - prawdopodobnie element promocji, warto sprawdzić w regulaminie promocji.",
+        "Pakiet 'Ostry' (20 kanałów) widoczny na vectra.pl/pakiety-tv - brak pełnej listy kanałów i relacji do Sport na Ostro."
       ]
     }
   ],
-  "bledy": [
-    "Vectra: Odpowiedź ucięta (max_tokens)"
-  ],
+  "bledy": [],
   "bez_zmian": [
     "Netia",
     "T-Mobile",
+    "Orange",
     "Play",
     "Plus",
     "INEA"
   ],
   "koszt": {
-    "input": 8463862,
-    "output": 145082,
-    "searches": 13,
-    "usd_orientacyjnie": 18.51
+    "input": 6828711,
+    "output": 97834,
+    "searches": 3,
+    "usd_orientacyjnie": 14.67
   },
-  "tekst": "Aktualizacja bazy TV: 2026-11-23\n\nOrange:\n  - (opis AI) Strona Telewizja Orange (s9, sprawdzona 2026-11-23) podaje teraz wprost: Extra TV z Internetem mobilnym 5G dla domu to 179 kanałów (ze światłowodem 230). Zaktualizowano technologię OTT 5G, warunki Extra TV, warunki ogólne i dwa pytania FAQ oraz zamknięto punkt w „do_sprawdzenia” o rozbieżności 179 vs 128.\n  - (opis AI) Strona Telewizja Orange wymienia też wariant „z abonamentem komórkowym”: ponad 40 kanałów, także poza domem w UE, na 3 urządzeniach. Orange nie podaje listy kanałów ani regulaminu tego wariantu, więc dodano go tylko do „do_sprawdzenia”, a nie jako pakiet.\n  - (opis AI) Zaktualizowano punkt o CANAL+ Domo i Kuchnia w Pakiecie Optymalnym. Na stronie jest teraz komunikat, że od 15 października promocyjne udostępnianie się skończyło, ale starszy wpis nadal mówi o oglądaniu za darmo do końca roku. Orange nie rozstrzyga tego jednoznacznie.\n  - (opis AI) Zaktualizowano daty sprawdzenia źródeł, które otwarto ponownie. Lista kanałów IPTV (01.09.2026), dokumenty Start TV i Extra TV (od 07.09.2026), regulaminy HBO/CANAL+/Polsat Sport Premium/Netflix/Amazon Prime (od 25.05.2026) oraz strony Netflix i HBO nie zmieniły się: kanały, ceny i zasady są takie same jak w poprzednich danych.\n  - (opis AI) Nie udało się ponownie otworzyć stron swiatlowod-z-tv i telewizja/eleven (limit narzędzia). Dane z nich zostawiono bez zmian, a ich daty sprawdzenia nie zostały zmienione.\nBez zmian: Netia, T-Mobile, Play, Plus, INEA\n\nBŁĘDY (dane tych operatorów zostały bez zmian):\n  - Vectra: Odpowiedź ucięta (max_tokens)\n\nKoszt orientacyjny: ~18.51 USD\nApka: https://kanaly.teleranking.pl/"
+  "tekst": "Aktualizacja bazy TV: 2026-11-30\n\nVectra:\n  - (opis AI) Netflix (obecny klient): na vectra.pl/netflix pojawiła się oferta Black Weeks, czyli Plan Podstawowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez okresu zobowiązania. Cena stała 37 zł/mies. bez zmian. Zapisano to w uwadze, cenie i zasadach.\n  - (opis AI) HBO Max (dodatek do TV): na vectra.pl/hbo-max pojawiła się oferta Black Weeks, czyli HBO + HBO Max Standardowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Ceny stałe (39,99 zł Standardowy, 49,99 zł Premium, aktywacja 5 zł) potwierdzone.\n  - (opis AI) Apple TV (obecny klient): na vectra.pl/apple-tv pojawiła się oferta Black Weeks, czyli 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Cena stała 34,99 zł od 2. miesiąca bez zmian. Zaktualizowano też FAQ o Apple TV.\n  - (opis AI) Disney+: strona (kopia z 16.11.2026) pokazuje nową ofertę tylko online: Internet do 600 Mb/s + 129 kanałów, 3 miesiące Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł w mies. 4-23, zobowiązanie 23 mies. Dopisano ją do ceny i zasad.\n  - (opis AI) W do_sprawdzenia dodano: koniec Black Weeks (media podają 16-30.11.2026, oficjalna strona nie podaje daty), promocyjne ceny Disney+ i CANAL+ Super Sport z mediów (niepotwierdzone w oficjalnym źródle), rozbieżność w okresie zobowiązania Black Weeks oraz nowe regulaminy, których nie dało się wczytać. Odświeżono daty sprawdzenia źródeł.\n  - (opis AI) Wykazy kanałów (IN01p v1.102 od 1.10.2026, IN16 v1.31) nadal są aktualnymi wersjami linkowanymi na stronach operatora. Pakiety i kanały bez zmian. Liczby kanałów na stronach oferty i Pakietów TV bez zmian.\nBez zmian: Netia, T-Mobile, Orange, Play, Plus, INEA\n\nKoszt orientacyjny: ~14.67 USD\nApka: https://kanaly.teleranking.pl/"
 }

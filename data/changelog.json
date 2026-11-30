@@ -1,5 +1,21 @@
 [
   {
+    "data": "2026-11-30",
+    "operatorzy": [
+      {
+        "operator": "Vectra",
+        "zmiany": [
+          "(opis AI) Netflix (obecny klient): na vectra.pl/netflix pojawiła się oferta Black Weeks, czyli Plan Podstawowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez okresu zobowiązania. Cena stała 37 zł/mies. bez zmian. Zapisano to w uwadze, cenie i zasadach.",
+          "(opis AI) HBO Max (dodatek do TV): na vectra.pl/hbo-max pojawiła się oferta Black Weeks, czyli HBO + HBO Max Standardowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Ceny stałe (39,99 zł Standardowy, 49,99 zł Premium, aktywacja 5 zł) potwierdzone.",
+          "(opis AI) Apple TV (obecny klient): na vectra.pl/apple-tv pojawiła się oferta Black Weeks, czyli 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Cena stała 34,99 zł od 2. miesiąca bez zmian. Zaktualizowano też FAQ o Apple TV.",
+          "(opis AI) Disney+: strona (kopia z 16.11.2026) pokazuje nową ofertę tylko online: Internet do 600 Mb/s + 129 kanałów, 3 miesiące Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł w mies. 4-23, zobowiązanie 23 mies. Dopisano ją do ceny i zasad.",
+          "(opis AI) W do_sprawdzenia dodano: koniec Black Weeks (media podają 16-30.11.2026, oficjalna strona nie podaje daty), promocyjne ceny Disney+ i CANAL+ Super Sport z mediów (niepotwierdzone w oficjalnym źródle), rozbieżność w okresie zobowiązania Black Weeks oraz nowe regulaminy, których nie dało się wczytać. Odświeżono daty sprawdzenia źródeł.",
+          "(opis AI) Wykazy kanałów (IN01p v1.102 od 1.10.2026, IN16 v1.31) nadal są aktualnymi wersjami linkowanymi na stronach operatora. Pakiety i kanały bez zmian. Liczby kanałów na stronach oferty i Pakietów TV bez zmian."
+        ]
+      }
+    ]
+  },
+  {
     "data": "2026-11-23",
     "operatorzy": [
       {
