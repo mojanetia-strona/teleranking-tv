@@ -1,5 +1,27 @@
 [
   {
+    "data": "2026-12-07",
+    "operatorzy": [
+      {
+        "operator": "Netia",
+        "zmiany": [
+          "Nowe kanały: Film Mania, SciFi",
+          "Usunięte kanały: SciFi Universal, Sundance TV",
+          "(opis AI) Pakiet L (oficjalna strona netia.pl/pl/telewizja/kanaly-tv, odczyt 2026-12-07): z listy zniknął kanał Sundance TV, a w jego miejsce jest Film Mania. Kanał SciFi Universal występuje teraz pod nazwą SciFi. Liczba kanałów bez zmian (L 189, S 95, M 120, XS 36). Ceny dodatków na stronie kanałów są bez zmian (HBO HD 25 zł w TV, 20 zł w Netia GO).",
+          "(opis AI) Zaktualizowano daty sprawdzenia źródeł s1, s2, s3, s12, s14 i sv1.",
+          "(opis AI) Do 'do_sprawdzenia' dopisano: jakość Film Mania i SciFi, nową ofertę „Pakiet Światłowód + TV 4K ze streamingami w abonamencie”, której cen nie da się odczytać ze statycznej strony, świąteczne okno otwarte (27 kanałów, tylko doniesienia portali) oraz niższą wartość kanałów na stronie Dla Każdego i starszy PDF z 01.01.2026.",
+          "(opis AI) Nie zmieniono pól potwierdzonych przez człowieka (streaming: HBO Max, Disney+, SkyShowtime, Amazon Prime Video, Apple TV, CANAL+ online, Eleven Sports). Oficjalne źródła im nie przeczą, ale ceny są ładowane dynamicznie i nie dało się ich odczytać."
+        ]
+      }
+    ],
+    "bledy": [
+      "Play: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbDLmfRF8MtocTS9nxL, path: /v1/messages, type: invalid_request_error)",
+      "Plus: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbKM7ujA3ZgkcHTR8fL, path: /v1/messages, type: invalid_request_error)",
+      "Vectra: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbNEpyp3sFsyCk5rV2u, path: /v1/messages, type: invalid_request_error)",
+      "INEA: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbRgGWj8m9zmAWbdDDe, path: /v1/messages, type: invalid_request_error)"
+    ]
+  },
+  {
     "data": "2026-11-30",
     "operatorzy": [
       {

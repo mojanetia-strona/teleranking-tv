@@ -1,28 +1,28 @@
 {
   "operator": "Netia",
   "slug": "netia",
-  "sprawdzono": "2026-11-30",
+  "sprawdzono": "2026-12-07",
   "zrodla": [
     {
       "id": "s1",
       "tytul": "Netia: Kanały TV (pakiety XS/S/M/L i pakiety dodatkowe)",
       "url": "https://www.netia.pl/pl/telewizja/kanaly-tv",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-07"
     },
     {
       "id": "s2",
       "tytul": "Netia: lista kanałów PDF \"Sprawdź gwiazdorskie pakiety TV\" (NETIA-757, sierpień 2026)",
       "url": "https://www.netia.pl/getmedia/f442a6c3-5310-4172-9110-39fd3d5d9b4f/NETIA-757-(N75-Programming)-2026-SIERPIEN.pdf",
       "typ": "pdf",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-07"
     },
     {
       "id": "s3",
       "tytul": "Netia: Telewizja (strona główna TV)",
       "url": "https://www.netia.pl/pl/telewizja",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-07"
     },
     {
       "id": "s4",
@@ -85,7 +85,7 @@
       "tytul": "Netia: Disney+",
       "url": "https://www.netia.pl/pl/disney",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-07"
     },
     {
       "id": "s13",
@@ -99,7 +99,7 @@
       "tytul": "Netia: HBO Max",
       "url": "https://www.netia.pl/pl/max",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-07"
     },
     {
       "id": "s15",
@@ -127,7 +127,7 @@
       "tytul": "Streaming: strona operatora",
       "url": "https://www.netia.pl/pl/internet?czas=24",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-07"
     },
     {
       "id": "sv2",
@@ -272,8 +272,8 @@
       "liczba_kanalow": 189,
       "liczba_kanalow_hd": 104,
       "zawiera_pakiet": "netia-m",
-      "opis": "Największy pakiet: M plus kanały filmowe i serialowe (AXN, AMC, FX, BBC, 13 Ulica, Epic Drama, Ale Kino+, Kino Polska), dokumentalne (National Geographic, History, Planete+), pełen zestaw dziecięcy (Disney, Nickelodeon, MiniMini+, teleTOON+), informacyjne zagraniczne (CNN, BBC News, Sky News) i niemieckojęzyczne. 96 kanałów dostępnych także w Netia GO.",
-      "warunki": "Cena podawana \"z internetem\". Dostępny także jako L 4K. Na netia.pl 189 kanałów, w PDF 188. Wg PDF: nagrywarka z 7-dniową historią w pakiecie L bez dodatkowej opłaty.",
+      "opis": "Największy pakiet: M plus kanały filmowe i serialowe (AXN, AMC, FX, BBC, 13 Ulica, Epic Drama, Ale Kino+, Kino Polska, Film Mania), dokumentalne (National Geographic, History, Planete+), pełen zestaw dziecięcy (Disney, Nickelodeon, MiniMini+, teleTOON+), informacyjne zagraniczne (CNN, BBC News, Sky News) i niemieckojęzyczne. 96 kanałów dostępnych także w Netia GO.",
+      "warunki": "Cena podawana \"z internetem\". Dostępny także jako L 4K. Na netia.pl 189 kanałów, w PDF 188. Wg PDF: nagrywarka z 7-dniową historią w pakiecie L bez dodatkowej opłaty. Od grudnia 2026 na stronie kanałów w L jest Film Mania i SciFi (zamiast Sundance TV i SciFi Universal).",
       "zrodla": [
         "s1",
         "s2"
@@ -2026,13 +2026,13 @@
       "uwagi": ""
     },
     {
-      "nazwa": "SciFi Universal",
+      "nazwa": "SciFi",
       "kategoria": "filmy i seriale",
       "jakosc": "SD",
       "pakiety": [
         "netia-l"
       ],
-      "uwagi": "dostępny także w Netia GO"
+      "uwagi": "dostępny także w Netia GO; wcześniej na stronie jako \"SciFi Universal\" (zmiana nazwy na liście, stan 2026-12-07)"
     },
     {
       "nazwa": "SKY NEWS",
@@ -2044,13 +2044,13 @@
       "uwagi": ""
     },
     {
-      "nazwa": "Sundance TV",
+      "nazwa": "Film Mania",
       "kategoria": "filmy i seriale",
-      "jakosc": "HD",
+      "jakosc": "SD",
       "pakiety": [
         "netia-l"
       ],
-      "uwagi": "dostępny także w Netia GO"
+      "uwagi": "dostępny także w Netia GO; na stronie kanałów od grudnia 2026 w miejsce Sundance TV; jakość do potwierdzenia (logo bez dopisku HD)"
     },
     {
       "nazwa": "Super RTL",
@@ -3047,7 +3047,7 @@
     "smart_tv_bez_dekodera": "Tak, przez aplikację Netia GO na telewizorach z Android TV, Apple TV oraz telewizorach Samsung wyprodukowanych od 2019 r. (wg komunikatu Netii); także przez Chromecast/AirPlay. Pakiet XS jest opisany jako dostęp bez dekodera. Pełne pakiety S/M/L na głównym telewizorze są sprzedawane z dekoderem. Pełnej listy marek (np. LG) Netia nie podaje.",
     "nagrywanie": "Giganagrywarka (nagrywanie w chmurze na dekoderze Netia Player): Basic - 100 godzin, przechowywanie 30 dni; Maxi - 1500 godzin, przechowywanie 120 dni. Można nagrywać jednocześnie dowolnie wiele programów; zaplanowane nagrania działają też przy dekoderze odłączonym od prądu. W ofercie Dla Każdego Giganagrywarka Maxi bez opłat przez 3 miesiące. Wg PDF: nagrywarka z 7-dniową historią w M i L bez dodatkowej opłaty, w S płatna.",
     "cofanie_i_ogladanie_od_poczatku": "Timeshift: cofanie do 2 godzin wstecz na kanałach objętych Giganagrywarką. Catch-up: do 7 dni wstecz na wybranych kanałach. Funkcja oglądania od początku (start-over) nie jest opisana na netia.pl.",
-    "vod": "Netia GO: programy i seriale z kanałów z pakietu na życzenie bez dodatkowych opłat, wypożyczalnia filmów (opłata doliczana do rachunku), Netia Premium (setki filmów, 20 zł/30 dni; wcześniej opisywane jako 30 dni za jedną opłatą).",
+    "vod": "Netia GO: programy i seriale z kanałów z pakietu na życzenie bez dodatkowych opłat, wypożyczalnia filmów (opłata doliczana do rachunku), Netia Premium (setki filmów, 20 zł/30 dni; wcześniej opisywane jako 30 dni za jedną opłatę).",
     "zrodla": [
       "s4",
       "s8",
@@ -3223,9 +3223,10 @@
     "Czy telewizja Netii jest w ogóle sprzedawana bez internetu Netii (brak wprost wykluczenia w oficjalnych dokumentach; wszystkie oferty są z internetem).",
     "Brak aktualnego (2026) regulaminu promocji / cennika ofert z TV - nie znaleziono dokumentów PDF na stronach ofert; strona netia.pl/pl/dokumenty zwraca błąd.",
     "Technologie: strona /pl/telewizja wspomina \"telewizję kablową\" - nie potwierdzono, czy Netia oferuje gdzieś DVB-C (np. w przejętych sieciach kablowych) ani w których sieciach działa IPTV.",
-    "Liczby kanałów niespójne: XS 36 (strona) vs 35 (PDF i komunikat prasowy), L 189 (strona) vs 188 (PDF); strona Dla Każdego podaje M = 118 kanałów, indeks ofert (/pakiety/internet-telewizja/elastyczna) podaje obecnie: Dla Każdego 82 kanały (46 HD), Dla Kinomaniaka 104 (65 HD), Dla Fanów Sportu 188 (119 HD) - nie zweryfikowano szczegółowo stron ofert; inne nagłówki 217/244/247 kanałów.",
+    "Liczby kanałów niespójne: XS 36 (strona) vs 35 (PDF i komunikat prasowy), L 189 (strona) vs 188 (PDF); strona Dla Każdego podaje M = 118 kanałów, a jej metaopis (2026-12-07) „77 kanałów, w tym 40 HD” i FAQ „ok. 92, 117 lub 194”; indeks ofert podawał wcześniej: Dla Każdego 82 kanały (46 HD), Dla Kinomaniaka 104 (65 HD), Dla Fanów Sportu 188 (119 HD) - nie zweryfikowano szczegółowo stron ofert; inne nagłówki 217/244/247 kanałów.",
     "Liczba kanałów w Netia GO: strona kanałów S 29 / M 48 / L 96, strona Netia GO S 24 / M 46 / L 96 (ta strona wygląda na nieaktualną, m.in. Polsat Sport Premium 7 kanałów, ceny pakietów inne); dla XS strona kanałów oznacza 3 kanały w Netia GO, a komunikat prasowy Netii mówi o 35 kanałach XS w aplikacji.",
-    "Jakość kanałów (SD/HD): ustalona z nazw na netia.pl i z częściowo odczytanej listy PDF (plik jest obrazem bez warstwy tekstowej). Kanały bez dopisku HD oznaczone jako SD mogą być w HD, szczególnie Polsat Sport Extra 1-4, Canal+ Sport 3-7, Canal+ Extra, Eleven Sports 4 (na netia.pl bez dopisku HD), kanały Disney/Nickelodeon.",
+    "Jakość kanałów (SD/HD): ustalona z nazw na netia.pl i z częściowo odczytanej listy PDF (plik jest obrazem bez warstwy tekstowej). Kanały bez dopisku HD oznaczone jako SD mogą być w HD, szczególnie Polsat Sport Extra 1-4, Canal+ Sport 3-7, Canal+ Extra, Eleven Sports 4 (na netia.pl bez dopisku HD), kanały Disney/Nickelodeon. Starszy oficjalny PDF (stan 01.01.2026) oznaczał Polsat Sport Extra 1-4, Canal+ Sport 3-4 i część kanałów Disney/Nickelodeon jako HD.",
+    "Pakiet L, zmiana z 2026-12-07: na stronie kanałów logo „Film Mania” zastąpiło Sundance TV, a „SciFi” zastąpiło „SciFi Universal”. Jakość SD obu kanałów wpisano z braku dopisku HD przy logo; liczbę kanałów HD w L (104) trzeba zweryfikować. Aktualnego PDF z tą zmianą nie znaleziono (PDF z sierpnia 2026 jest obrazem, a starszy PDF ze stanem 01.01.2026 jeszcze ma Sundance Channel na pozycji 144).",
     "Przypis na dole PDF (warunki kanałów 4K w pakietach S 4K/M 4K/L 4K, okresy promocyjne) jest nieczytelny w dostępnej rozdzielczości.",
     "Zawartość pakietów Dla Kinomaniaka, Dla Fanów Sportu i Na start - który pakiet bazowy S/M/L, brak jednoznacznej informacji.",
     "Netflix: brak jakiejkolwiek informacji (ani aplikacji na dekoderze EVOBOX, ani oferty).",
@@ -3238,11 +3239,13 @@
     "Na stronie kanałów są też pakiety CANAL+ z oznaczeniem \"+6\" przy CANAL+ ULTRA - znaczenie niejasne.",
     "Kategorie kanałów przypisane redakcyjnie (Netia nie publikuje podziału na kategorie).",
     "Okno otwarte CANAL+ 360: portal Telix (7.10.2026) pisze, że CANAL+ 360 (EPG 42) jest dostępny bez opłat już w najniższych pakietach (Na Start w Elastycznej TV oraz S w pakietyzacji SML), bez daty końca. Nie potwierdzono tego na oficjalnych stronach Netii (strona kanałów pokazuje CANAL+ 360 tylko w dodatkach). Ten sam portal wspomina też o nazewnictwie ofert „Elastyczna TV” i „SML”, którego oficjalna strona kanałów nie używa - do wyjaśnienia z Netią.",
+    "Świąteczne okno otwarte (doniesienia portali hdtvpolska.com i telepolis.pl z grudnia 2026): ok. 27 odkodowanych kanałów, głównie z pakietu L i FilmBox+, m.in. FilmMania, SciFi, AMC, FX, 13 Ulica. Brak potwierdzenia w oficjalnym źródle Netii (strona kanałów go nie pokazuje), więc nie wpisano do kanałów. Trzeba sprawdzić zakres, daty i pakiety u Netii.",
+    "Nowa oferta na netia.pl (2026-12-07): „Pakiet Światłowód + TV 4K ze streamingami w abonamencie” (link Dla Każdego z filtrem dobierz=sky_apple_prime, czyli SkyShowtime, Apple TV i Amazon Prime), promocja z hasłem Black Week (3 mies. abonamentu 0 zł po rabatach). Ceny i skład ładowane są dynamicznie i nie dało się ich odczytać, więc nie zaktualizowano sekcji streaming. Strona /pl/internet pokazuje „Światłowód ze streamingami i 6 mies. abonamentu za 0 zł po rabatach”.",
     "Streaming: cena Disney+ w Netii (jako dodatek do TV i w ofercie Internet z Disney+) – strona netia.pl/pl/disney nie podaje kwot.",
     "Streaming: które taryfy Netii zawierają SkyShowtime oraz czy można podpiąć istniejące konto SkyShowtime – brak informacji na stronie.",
-    "Streaming: cena HBO Max – strona /pl/max podaje 'od 25 zł/mies.', strona Netia GO 'HBO HD 20 zł'; nie wiadomo, czy to ta sama usługa; brak regulaminu/cennika PDF. Informacja o planie Premium dla dostępu bezterminowego do 31.01.2025 nieaktualna.",
+    "Streaming: cena HBO Max – strona /pl/max podaje 'od 25 zł/mies.', strona Netia GO 'HBO HD 20 zł'; na stronie kanałów (2026-12-07) HBO HD: 25 zł w TV i 20 zł w Netia GO (zgodne z 25 zł z PDF); brak regulaminu/cennika PDF. Informacja o planie Premium dla dostępu bezterminowego do 31.01.2025 nieaktualna.",
     "Streaming: ceny po 6-mies. promocji dla ofert z Amazon Prime i Apple TV oraz regulaminy tych promocji (strona mówi o PDF, ale nie linkuje).",
-    "Streaming: biuro prasowe Netii (powiązane artykuły, 28.08.2026) informuje o kampanii oferty internet z TV i Amazon Prime za 35 zł miesięcznie; to inna kwota niż 85 zł w danych ze strony s15. Strony Amazon Prime i Apple TV nie zostały ponownie otwarte w tym sprawdzeniu (limit narzędzia), więc ceny wymagają weryfikacji.",
+    "Streaming: biuro prasowe Netii (powiązane artykuły, 28.08.2026) informuje o kampanii oferty internet z TV i Amazon Prime za 35 zł miesięcznie; to inna kwota niż 85 zł w danych ze strony s15. Strony Amazon Prime i Apple TV nie zostały ponownie otwarte w tym sprawdzeniu (limit narzędzia), więc ceny wymagają weryfikacji. Podobnie nie odświeżono stron SkyShowtime, Dla Kinomaniaka, Dla Fanów Sportu i CANAL+ (limit narzędzia), a ceny na stronach ofert ładują się dynamicznie.",
     "Streaming: warunki rezygnacji i odnawiania pakietów Netia Premium / Premium Sport w Netia GO (komunikat prasowy podaje tylko cenę za 30 dni i skład).",
     "Streaming: Apple TV, SkyShowtime, Disney+ i Amazon Prime to oferty łączone (zestaw), nie „w cenie”: dopłata vs ten sam internet to ok. +20 zł (Apple, Sky), +25 zł (Disney+), +5 zł (Prime).",
     "Streaming: Strona /skyshowtime pisze „w cenie wybranych taryf, bez dodatkowych opłat”, ale konfigurator pokazuje +20 zł. Klientowi mówić cenę całej oferty.",

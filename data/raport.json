@@ -1,44 +1,45 @@
 {
-  "data": "2026-11-30",
+  "data": "2026-12-07",
   "operatorzy": [
     {
-      "operator": "Vectra",
+      "operator": "Netia",
       "zmiany": [
-        "(opis AI) Netflix (obecny klient): na vectra.pl/netflix pojawiła się oferta Black Weeks, czyli Plan Podstawowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez okresu zobowiązania. Cena stała 37 zł/mies. bez zmian. Zapisano to w uwadze, cenie i zasadach.",
-        "(opis AI) HBO Max (dodatek do TV): na vectra.pl/hbo-max pojawiła się oferta Black Weeks, czyli HBO + HBO Max Standardowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Ceny stałe (39,99 zł Standardowy, 49,99 zł Premium, aktywacja 5 zł) potwierdzone.",
-        "(opis AI) Apple TV (obecny klient): na vectra.pl/apple-tv pojawiła się oferta Black Weeks, czyli 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Cena stała 34,99 zł od 2. miesiąca bez zmian. Zaktualizowano też FAQ o Apple TV.",
-        "(opis AI) Disney+: strona (kopia z 16.11.2026) pokazuje nową ofertę tylko online: Internet do 600 Mb/s + 129 kanałów, 3 miesiące Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł w mies. 4-23, zobowiązanie 23 mies. Dopisano ją do ceny i zasad.",
-        "(opis AI) W do_sprawdzenia dodano: koniec Black Weeks (media podają 16-30.11.2026, oficjalna strona nie podaje daty), promocyjne ceny Disney+ i CANAL+ Super Sport z mediów (niepotwierdzone w oficjalnym źródle), rozbieżność w okresie zobowiązania Black Weeks oraz nowe regulaminy, których nie dało się wczytać. Odświeżono daty sprawdzenia źródeł.",
-        "(opis AI) Wykazy kanałów (IN01p v1.102 od 1.10.2026, IN16 v1.31) nadal są aktualnymi wersjami linkowanymi na stronach operatora. Pakiety i kanały bez zmian. Liczby kanałów na stronach oferty i Pakietów TV bez zmian."
+        "Nowe kanały: Film Mania, SciFi",
+        "Usunięte kanały: SciFi Universal, Sundance TV",
+        "(opis AI) Pakiet L (oficjalna strona netia.pl/pl/telewizja/kanaly-tv, odczyt 2026-12-07): z listy zniknął kanał Sundance TV, a w jego miejsce jest Film Mania. Kanał SciFi Universal występuje teraz pod nazwą SciFi. Liczba kanałów bez zmian (L 189, S 95, M 120, XS 36). Ceny dodatków na stronie kanałów są bez zmian (HBO HD 25 zł w TV, 20 zł w Netia GO).",
+        "(opis AI) Zaktualizowano daty sprawdzenia źródeł s1, s2, s3, s12, s14 i sv1.",
+        "(opis AI) Do 'do_sprawdzenia' dopisano: jakość Film Mania i SciFi, nową ofertę „Pakiet Światłowód + TV 4K ze streamingami w abonamencie”, której cen nie da się odczytać ze statycznej strony, świąteczne okno otwarte (27 kanałów, tylko doniesienia portali) oraz niższą wartość kanałów na stronie Dla Każdego i starszy PDF z 01.01.2026.",
+        "(opis AI) Nie zmieniono pól potwierdzonych przez człowieka (streaming: HBO Max, Disney+, SkyShowtime, Amazon Prime Video, Apple TV, CANAL+ online, Eleven Sports). Oficjalne źródła im nie przeczą, ale ceny są ładowane dynamicznie i nie dało się ich odczytać."
       ],
       "do_sprawdzenia": [
-        "Multiroom: maksymalna liczba dodatkowych dekoderów, czy kolejne dekodery mają ten sam pakiet, jakie modele - strona odsyła do formularza, brak danych w regulaminie (tylko definicja 'Gniazda Dodatkowego').",
-        "Nagrywanie w chmurze TV Smart: limit godzin niespójny (10 h vs 100 h na stronie dekoderów), czas przechowywania nieznany.",
-        "Super Film & Sport: dokładny skład (189/190/191 kanałów w różnych źródłach) - przypisanie kanałów w 'kanaly' wyprowadzone z opisu na vectra.pl/pakiety-tv (Platynowy + HBO + FilmBox+ + Sport na Ostro), nie z wykazu IN01p. Strona Pakietów Premium (30.11.2026) mówi też o serwisie Max w wariancie Premium w tym pakiecie - nie sprawdzono tego w cenniku ani regulaminie.",
-        "TV Smart: liczby kanałów w ofercie (41/81/125) nie zgadzają się z wykazem IN16 v1.31 (27/66/110) ani ze stroną vectra.pl/pakiety-tv z 30.11.2026 (27/61/104; HD 24?/58/90) - nie potwierdzono, skąd różnice.",
-        "Liczby kanałów HD w kablówce: strona vectra.pl/pakiety-tv (30.11.2026) podaje 33/59/105/135/156 HD (Stalowy/Srebrny/Złoty/Platynowy/Super Film&Sport), a w danych jest 35/60/109/143/160 (z wykazu EPG IN01 2.27). Nie rozstrzygnięto, które są aktualne.",
-        "TV Smart: czy wymaga internetu Vectry (regulamin telewizji pkt 5.2 dla dekodera Smart: tak; regulamin TV Smart: tylko min. 10/25 Mb/s) - niespójne.",
-        "Lista Smart TV (Samsung, LG, Android TV) obsługujących aplikację TV Smart GO - niepodana.",
-        "Kategorie i jakość kanałów przyjęto z wykazu EPG IN01 2.27 (kwiecień 2026); kanały spoza tego wykazu (np. FilmBox+, Echo24, kanały ukraińskie) skategoryzowano wg nazwy. Część kanałów SD w EPG może być nadawana w HD.",
-        "HBO w Złotym/Platynowym: strona oferty podaje HBO w cenie, ale wykaz IN01p traktuje HBO jako osobny pakiet - prawdopodobnie element promocji, warto sprawdzić w regulaminie promocji.",
-        "Pakiet 'Ostry' (20 kanałów) widoczny na vectra.pl/pakiety-tv - brak pełnej listy kanałów i relacji do Sport na Ostro."
+        "Czy telewizja Netii jest w ogóle sprzedawana bez internetu Netii (brak wprost wykluczenia w oficjalnych dokumentach; wszystkie oferty są z internetem).",
+        "Brak aktualnego (2026) regulaminu promocji / cennika ofert z TV - nie znaleziono dokumentów PDF na stronach ofert; strona netia.pl/pl/dokumenty zwraca błąd.",
+        "Technologie: strona /pl/telewizja wspomina \"telewizję kablową\" - nie potwierdzono, czy Netia oferuje gdzieś DVB-C (np. w przejętych sieciach kablowych) ani w których sieciach działa IPTV.",
+        "Liczby kanałów niespójne: XS 36 (strona) vs 35 (PDF i komunikat prasowy), L 189 (strona) vs 188 (PDF); strona Dla Każdego podaje M = 118 kanałów, a jej metaopis (2026-12-07) „77 kanałów, w tym 40 HD” i FAQ „ok. 92, 117 lub 194”; indeks ofert podawał wcześniej: Dla Każdego 82 kanały (46 HD), Dla Kinomaniaka 104 (65 HD), Dla Fanów Sportu 188 (119 HD) - nie zweryfikowano szczegółowo stron ofert; inne nagłówki 217/244/247 kanałów.",
+        "Liczba kanałów w Netia GO: strona kanałów S 29 / M 48 / L 96, strona Netia GO S 24 / M 46 / L 96 (ta strona wygląda na nieaktualną, m.in. Polsat Sport Premium 7 kanałów, ceny pakietów inne); dla XS strona kanałów oznacza 3 kanały w Netia GO, a komunikat prasowy Netii mówi o 35 kanałach XS w aplikacji.",
+        "Jakość kanałów (SD/HD): ustalona z nazw na netia.pl i z częściowo odczytanej listy PDF (plik jest obrazem bez warstwy tekstowej). Kanały bez dopisku HD oznaczone jako SD mogą być w HD, szczególnie Polsat Sport Extra 1-4, Canal+ Sport 3-7, Canal+ Extra, Eleven Sports 4 (na netia.pl bez dopisku HD), kanały Disney/Nickelodeon. Starszy oficjalny PDF (stan 01.01.2026) oznaczał Polsat Sport Extra 1-4, Canal+ Sport 3-4 i część kanałów Disney/Nickelodeon jako HD.",
+        "Pakiet L, zmiana z 2026-12-07: na stronie kanałów logo „Film Mania” zastąpiło Sundance TV, a „SciFi” zastąpiło „SciFi Universal”. Jakość SD obu kanałów wpisano z braku dopisku HD przy logo; liczbę kanałów HD w L (104) trzeba zweryfikować. Aktualnego PDF z tą zmianą nie znaleziono (PDF z sierpnia 2026 jest obrazem, a starszy PDF ze stanem 01.01.2026 jeszcze ma Sundance Channel na pozycji 144).",
+        "Przypis na dole PDF (warunki kanałów 4K w pakietach S 4K/M 4K/L 4K, okresy promocyjne) jest nieczytelny w dostępnej rozdzielczości.",
+        "Zawartość pakietów Dla Kinomaniaka, Dla Fanów Sportu i Na start - który pakiet bazowy S/M/L, brak jednoznacznej informacji.",
+        "Netflix: brak jakiejkolwiek informacji (ani aplikacji na dekoderze EVOBOX, ani oferty)."
       ]
     }
   ],
-  "bledy": [],
+  "bledy": [
+    "Play: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbDLmfRF8MtocTS9nxL, path: /v1/messages, type: invalid_request_error)",
+    "Plus: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbKM7ujA3ZgkcHTR8fL, path: /v1/messages, type: invalid_request_error)",
+    "Vectra: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbNEpyp3sFsyCk5rV2u, path: /v1/messages, type: invalid_request_error)",
+    "INEA: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbRgGWj8m9zmAWbdDDe, path: /v1/messages, type: invalid_request_error)"
+  ],
   "bez_zmian": [
-    "Netia",
     "T-Mobile",
-    "Orange",
-    "Play",
-    "Plus",
-    "INEA"
+    "Orange"
   ],
   "koszt": {
-    "input": 6828711,
-    "output": 97834,
-    "searches": 3,
-    "usd_orientacyjnie": 14.67
+    "input": 3011188,
+    "output": 60565,
+    "searches": 6,
+    "usd_orientacyjnie": 6.69
   },
-  "tekst": "Aktualizacja bazy TV: 2026-11-30\n\nVectra:\n  - (opis AI) Netflix (obecny klient): na vectra.pl/netflix pojawiła się oferta Black Weeks, czyli Plan Podstawowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez okresu zobowiązania. Cena stała 37 zł/mies. bez zmian. Zapisano to w uwadze, cenie i zasadach.\n  - (opis AI) HBO Max (dodatek do TV): na vectra.pl/hbo-max pojawiła się oferta Black Weeks, czyli HBO + HBO Max Standardowy za 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Ceny stałe (39,99 zł Standardowy, 49,99 zł Premium, aktywacja 5 zł) potwierdzone.\n  - (opis AI) Apple TV (obecny klient): na vectra.pl/apple-tv pojawiła się oferta Black Weeks, czyli 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, bez zobowiązania. Cena stała 34,99 zł od 2. miesiąca bez zmian. Zaktualizowano też FAQ o Apple TV.\n  - (opis AI) Disney+: strona (kopia z 16.11.2026) pokazuje nową ofertę tylko online: Internet do 600 Mb/s + 129 kanałów, 3 miesiące Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł w mies. 4-23, zobowiązanie 23 mies. Dopisano ją do ceny i zasad.\n  - (opis AI) W do_sprawdzenia dodano: koniec Black Weeks (media podają 16-30.11.2026, oficjalna strona nie podaje daty), promocyjne ceny Disney+ i CANAL+ Super Sport z mediów (niepotwierdzone w oficjalnym źródle), rozbieżność w okresie zobowiązania Black Weeks oraz nowe regulaminy, których nie dało się wczytać. Odświeżono daty sprawdzenia źródeł.\n  - (opis AI) Wykazy kanałów (IN01p v1.102 od 1.10.2026, IN16 v1.31) nadal są aktualnymi wersjami linkowanymi na stronach operatora. Pakiety i kanały bez zmian. Liczby kanałów na stronach oferty i Pakietów TV bez zmian.\nBez zmian: Netia, T-Mobile, Orange, Play, Plus, INEA\n\nKoszt orientacyjny: ~14.67 USD\nApka: https://kanaly.teleranking.pl/"
+  "tekst": "Aktualizacja bazy TV: 2026-12-07\n\nNetia:\n  - Nowe kanały: Film Mania, SciFi\n  - Usunięte kanały: SciFi Universal, Sundance TV\n  - (opis AI) Pakiet L (oficjalna strona netia.pl/pl/telewizja/kanaly-tv, odczyt 2026-12-07): z listy zniknął kanał Sundance TV, a w jego miejsce jest Film Mania. Kanał SciFi Universal występuje teraz pod nazwą SciFi. Liczba kanałów bez zmian (L 189, S 95, M 120, XS 36). Ceny dodatków na stronie kanałów są bez zmian (HBO HD 25 zł w TV, 20 zł w Netia GO).\n  - (opis AI) Zaktualizowano daty sprawdzenia źródeł s1, s2, s3, s12, s14 i sv1.\n  - (opis AI) Do 'do_sprawdzenia' dopisano: jakość Film Mania i SciFi, nową ofertę „Pakiet Światłowód + TV 4K ze streamingami w abonamencie”, której cen nie da się odczytać ze statycznej strony, świąteczne okno otwarte (27 kanałów, tylko doniesienia portali) oraz niższą wartość kanałów na stronie Dla Każdego i starszy PDF z 01.01.2026.\n  - (opis AI) Nie zmieniono pól potwierdzonych przez człowieka (streaming: HBO Max, Disney+, SkyShowtime, Amazon Prime Video, Apple TV, CANAL+ online, Eleven Sports). Oficjalne źródła im nie przeczą, ale ceny są ładowane dynamicznie i nie dało się ich odczytać.\nBez zmian: T-Mobile, Orange\n\nBŁĘDY (dane tych operatorów zostały bez zmian):\n  - Play: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbDLmfRF8MtocTS9nxL, path: /v1/messages, type: invalid_request_error)\n  - Plus: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbKM7ujA3ZgkcHTR8fL, path: /v1/messages, type: invalid_request_error)\n  - Vectra: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbNEpyp3sFsyCk5rV2u, path: /v1/messages, type: invalid_request_error)\n  - INEA: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChnbRgGWj8m9zmAWbdDDe, path: /v1/messages, type: invalid_request_error)\n\nKoszt orientacyjny: ~6.69 USD\nApka: https://kanaly.teleranking.pl/"
 }
