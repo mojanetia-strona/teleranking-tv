@@ -1,8 +1,8 @@
-name: Cotygodniowa aktualizacja bazy TV
+name: Comiesięczna aktualizacja bazy TV
 
 on:
   schedule:
-    - cron: "17 4 * * 1"   # poniedziałek ok. 6:17 czasu polskiego (zimą 5:17)
+    - cron: "17 4 2 * *"   # 2. dnia miesiąca ok. 6:17 czasu polskiego (zimą 5:17)
   workflow_dispatch:
     inputs:
       only:
@@ -10,7 +10,7 @@ on:
         required: false
         default: ""
       force:
-        description: "Sprawdź przez AI nawet jeśli strony operatorów się nie zmieniły (tak/nie)"
+        description: "DROGIE pełne sprawdzenie: AI samo przeszukuje strony, ok. 1-3 USD za operatora (tak/nie)"
         required: false
         default: "nie"
       tylko_hashe:

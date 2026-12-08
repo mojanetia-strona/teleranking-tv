@@ -1,13 +1,13 @@
 name: Dane publiczne (porównywarka na teleranking.pl)
 
 # Buduje public/tv.json i logotypy dla porównywarki kanałów na teleranking.pl.
-# Uruchamia się po każdej zmianie danych (w tym po cotygodniowej aktualizacji) albo ręcznie.
+# Uruchamia się po każdej zmianie danych (w tym po comiesięcznej aktualizacji) albo ręcznie.
 on:
   push:
     branches: [main]
     paths: ['data/**', 'scripts/build_public.py', 'scripts/fetch_logos.py']
   workflow_run:
-    workflows: ["Cotygodniowa aktualizacja bazy TV"]
+    workflows: ["Comiesięczna aktualizacja bazy TV"]
     types: [completed]
   workflow_dispatch:
 

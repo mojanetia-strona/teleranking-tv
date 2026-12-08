@@ -6,20 +6,19 @@ Apka: https://kanaly.teleranking.pl/
 
 ## Jak to działa
 
-1. **Co poniedziałek rano** GitHub Actions (`.github/workflows/aktualizacja.yml`) uruchamia `scripts/update.py`.
-2. Skrypt dla każdego operatora wysyła obecne dane do Claude API. Claude sam czyta oficjalne strony i PDF-y operatora i zwraca `BEZ_ZMIAN` albo poprawione dane.
+1. **2. dnia każdego miesiąca rano** GitHub Actions (`.github/workflows/aktualizacja.yml`) uruchamia `scripts/update.py`.
+2. `scripts/zrodla.py` pobiera strony i PDF-y operatorów i bez AI wylicza, co się zmieniło (stan: `data/zrodla-stan/`). Tylko zmiany idą do Haiku (odsiewa nieistotne), a istotne w jednym zapytaniu do Sonneta, który zwraca same poprawki. Limit kosztu na przebieg: `MAX_USD` (domyślnie 5).
 3. Skrypt sprawdza wynik (bezpieczniki: np. odrzuca dane, jeśli nagle zniknęło 40% kanałów), liczy różnice i zapisuje do `data/`.
-4. Zmiany trafiają do `data/changelog.json` (zakładka "Zmiany" w apce), a raport idzie do Make (scenariusz "Teleranking TV: raport cotygodniowej aktualizacji (mail)") i dalej mailem.
+4. Zmiany trafiają do `data/changelog.json` (zakładka "Zmiany" w apce), a raport do `data/raport.json`.
 5. GitHub Pages sam odświeża apkę po zapisie.
 
 ## Sekrety repo (Settings → Secrets and variables → Actions)
 
 - `ANTHROPIC_API_KEY` - klucz z https://console.anthropic.com/settings/keys
-- `MAKE_WEBHOOK_URL` - adres webhooka Make do raportu mailowego
 
 ## Ręczne uruchomienie
 
-Actions → "Cotygodniowa aktualizacja bazy TV" → Run workflow. W polu "only" można podać wybranych operatorów, np. `netia,vectra`.
+Actions → "Comiesięczna aktualizacja bazy TV" → Run workflow. W polu "only" można podać wybranych operatorów, np. `netia,vectra`. `force=tak` to drogie, pełne sprawdzenie (ok. 1-3 USD za operatora), używać wyjątkowo.
 
 ## Zasady danych
 
