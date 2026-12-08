@@ -8,6 +8,7 @@ import html as htmlmod
 import io
 import json
 import re
+import time
 import urllib.parse
 import urllib.request
 
@@ -22,6 +23,11 @@ def czysty_url(url):
 
 
 def pobierz(url):
+    """Pobranie z jednym ponowieniem po przerwie (strony operatorów czasem chwilowo odmawiają)."""
+    return _pobierz(url) or (time.sleep(5) or _pobierz(url))
+
+
+def _pobierz(url):
     """(linie, odcisk, linki_pdf) albo None, gdy źródła nie da się odczytać."""
     adres = czysty_url(url)
     try:
@@ -57,7 +63,8 @@ def pobierz(url):
             return None
         odcisk = hashlib.sha256(stary.encode("utf-8")).hexdigest()[:16]  # zgodny ze starym zrodla-hashe.json
         return linie, odcisk, pdfy
-    except Exception:
+    except Exception as e:
+        print(f"  nie pobrano {adres[:110]}: {e}", flush=True)
         return None
 
 

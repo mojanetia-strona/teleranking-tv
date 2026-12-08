@@ -341,8 +341,9 @@ def main():
             if niedostepne:
                 report["niedostepne"][name] = niedostepne
             log(f"źródła: {len(nowy_stan)}, zmienione: {len(zmiany)}, niedostępne: {len(niedostepne)}")
-            if urls and not nowy_stan:
-                raise RuntimeError("Nie udało się pobrać żadnego źródła")
+            niepelne = len(niedostepne) * 3 > len(set(map(zrodla.czysty_url, urls)))
+            if niepelne and not tak("FORCE"):
+                report["bledy"].append(f"{name}: sprawdzenie niepełne, nie pobrano {len(niedostepne)} źródeł")
             if tak("TYLKO_HASHE"):
                 zrodla.zapisz_stan(stan_path, nowy_stan)
                 report["bez_zmian"].append(name)
@@ -362,9 +363,10 @@ def main():
             log(f"koszt narastająco: {koszt['usd']:.3f} USD")
             if new is None:
                 zrodla.zapisz_stan(stan_path, nowy_stan)
-                old["sprawdzono"] = TODAY
-                path.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-                report["bez_zmian"].append(name)
+                if not niepelne or tak("FORCE"):
+                    old["sprawdzono"] = TODAY
+                    path.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                    report["bez_zmian"].append(name)
                 continue
             validate(new, old, slug)
             changes = diff(old, new)
@@ -388,7 +390,8 @@ def main():
     cl = json.loads(cl_path.read_text(encoding="utf-8")) if cl_path.exists() else []
     if report["bledy"]:
         entry["bledy"] = report["bledy"]
-    cl.insert(0, entry)
+    if entry["operatorzy"] or entry.get("bledy"):
+        cl.insert(0, entry)
     cl_path.write_text(json.dumps(cl[:60], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     koszt["usd_orientacyjnie"] = round(koszt.pop("usd"), 2)
