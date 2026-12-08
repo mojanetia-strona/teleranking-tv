@@ -3,26 +3,13 @@
   "operatorzy": [],
   "bledy": [],
   "bez_zmian": [
-    "Netia",
-    "T-Mobile",
     "Orange"
   ],
   "niedostepne": {
-    "Netia": [
-      "https://www.netia.pl/getmedia/f442a6c3-5310-4172-9110-39fd3d5d9b4f/NETIA-757-(N75-Programming)-2026-SIERPIEN.pdf"
-    ],
     "Orange": [
-      "https://www.orange.pl/medias/omni/lp/b2c/tv/tv_mobilna/Lista-kana%C5%82%C3%B3w-TV-w-technologii-IPTV.pdf",
-      "https://www.orange.pl/telewizja/telewizja-orange",
-      "https://www.orange.pl/swiatlowod-z-tv",
-      "https://www.orange.pl/poradnik/orange-tv-pakiety-dopasowane-do-twoich-potrzeb/",
       "https://www.orange.pl/poradnik/dekoder-orange-tv-czego-potrzebujesz-aby-korzystac-z-telewizji-orange/",
       "https://www.orange.pl/poradnik/telewizja-w-orange-wszystko-co-warto-wiedziec/",
-      "https://www.orange.pl/view/regulaminy_cenniki",
-      "https://www.orange.pl/telewizja/netflix",
-      "https://www.orange.pl/internet/swiatlowod-z-netflix",
-      "https://www.orange.pl/telewizja/hbo",
-      "https://www.orange.pl/telewizja/eleven"
+      "https://www.orange.pl/view/regulaminy_cenniki"
     ]
   },
   "koszt": {
@@ -32,5 +19,5 @@
     "searches": 0,
     "usd_orientacyjnie": 0.0
   },
-  "tekst": "Aktualizacja bazy TV: 2026-12-08\n\nBez zmian: Netia, T-Mobile, Orange\n\nŹródła, których nie dało się pobrać (zostaje ostatni znany stan): Netia 1, Orange 11\n\nKoszt orientacyjny: ~0.0 USD\nApka: https://kanaly.teleranking.pl/"
+  "tekst": "Aktualizacja bazy TV: 2026-12-08\n\nBez zmian: Orange\n\nŹródła, których nie dało się pobrać (zostaje ostatni znany stan): Orange 3\n\nKoszt orientacyjny: ~0.0 USD\nApka: https://kanaly.teleranking.pl/"
 }
