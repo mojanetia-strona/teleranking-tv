@@ -1,5 +1,46 @@
 [
   {
+    "data": "2026-12-08",
+    "operatorzy": [
+      {
+        "operator": "Play",
+        "zmiany": [
+          "(opis AI) Netflix: strona play.pl/oferta/play-telewizja potwierdza obecne dane (2 mies. gratis tylko dla Planu Podstawowego przy zakupie Telewizji MAX, potem 37 zł/mies., rezygnacja w dowolnym momencie). Zmian w streamingu nie ma.",
+          "(opis AI) Wykaz s9 (Max i Max Plus, od 12.06.2026) zawiera teraz własną listę, bez Cinemax i FILMBOX+. Wcześniej odczyt zwracał treść Max Premium. Zaktualizowano notatkę w do_sprawdzenia: nadal nie ma podziału między Max i Max Plus, a pakiet kablowy został w danych jako wpis zbiorczy.",
+          "(opis AI) Artykuł o pakiecie Ukraina (s10) z 20.03.2026 podaje dla TNG 15 pkt. Obecne dane mają 20 pkt/mies. (wg aktualnej listy). Dane zostawiono bez zmian, a rozbieżność dopisano do do_sprawdzenia.",
+          "(opis AI) Strona play-telewizja podaje Multiroom za 25 zł/mies. Nie wpisano tej ceny, bo poza sekcją streaming nie podajemy cen usług TV. Pozostałe dane na stronie (kanały sportowe, lista serwisów, multiroom, nagrania do pół roku, catch-up 7 dni) zgadzają się z obecnymi."
+        ]
+      },
+      {
+        "operator": "Plus",
+        "zmiany": [
+          "(opis AI) Sprawdzono ponownie strony streamingowe Plus i Polsat Box (plus.pl/streaming, Disney+, SkyShowtime, Amazon Prime, Apple TV, FilmBox) oraz regulamin Usług Łączonych (wersja 01.10.2026, program do 03.11.2026). Ceny i zasady w sekcji „streaming”, pakiety, kanały i dodatki pozostają zgodne ze źródłami, więc ich nie zmieniano.",
+          "(opis AI) do_sprawdzenia: usunięto uwagę o stronie plus.pl/amazonprime pokazującej „30 zł do 03.11”. Strona podaje już 3-PAK 40 zł i 4-PAK 55 zł, zgodnie z plus.pl/streaming.",
+          "(opis AI) do_sprawdzenia: usunięto uwagę o sprzecznych liczbach na plus.pl/appletv. Strona podaje teraz spójnie 3-PAK 40 zł (od 90 zł z umową) i Zestaw 4 Stream 55 zł (od 105 zł).",
+          "(opis AI) do_sprawdzenia: zaktualizowano uwagę o stopkach prawnych plus.pl/streaming. Wymieniają one już Stream 3 i Stream Trio po 40 zł oraz Zestaw 4 Stream za 55 zł, ale regulaminy Stream z 18.08.2026 są nadal oznaczone jako archiwalne.",
+          "(opis AI) do_sprawdzenia: dodano uwagę, że w stopkach plus.pl lista serwisów do „2 lub 4” wymienia tylko pięć pozycji (Disney+, HBO Max, SkyShowtime, Polsat Box Go Premium i Sport), a nagłówek mówi o sześciu. Nie potwierdzono więc, czy Apple TV jest w tym wyborze."
+        ]
+      },
+      {
+        "operator": "INEA",
+        "zmiany": [
+          "Nowe kanały: FilmMania, Music Gold, Music TV",
+          "Usunięte kanały: Nuta Gold, Nuta.TV, Sundance",
+          "(opis AI) Wykaz kanałów INEA obowiązuje od 1.12.2026 (wcześniej stan na 8.10.2026). Zaktualizowano tytuł i datę sprawdzenia źródła s1.",
+          "(opis AI) Usunięto kanał Sundance. Nie ma go w nowym wykazie GPON ani w części poza GPON. Na jego miejscu w pakietach EXTRA i SELECT (HFC) jest nowy kanał FilmMania, a liczba 16 kanałów filmowych w EXTRA się zgadza.",
+          "(opis AI) Dodano kanał FilmMania (filmy i seriale) w pakietach EXTRA oraz SELECT (HFC). Przypisanie do HFC wynika z liczby kanałów w kategorii (15 w SELECT), bo nowy wykaz nie wymienia go osobno w części poza GPON.",
+          "(opis AI) Usunięto kanały Nuta Gold i Nuta.TV. Nowy wykaz zawiera Music Gold i Music TV na tych samych pozycjach (EXTRA i SELECT w HFC). Prawdopodobna zmiana nazwy, ale oficjalnie niepotwierdzona (dopisano do „do_sprawdzenia”).",
+          "(opis AI) Dodano kanały Music Gold i Music TV (muzyczne) w pakietach EXTRA oraz SELECT (HFC).",
+          "(opis AI) Pozostałe kanały i liczby w pakietach (START 56, REGIO 16, CLASSIC 65, EXTRA 121, FILM 5, KIDS 5, SPORT 11, DOCUMENT 6, ELEVEN 5, EUROSPORT 2, PLAY 7, HFC: 62/53/100 itd.) oraz skład pakietów premium CANAL+/CINEMAX/HBO bez zmian. Remonty TV nadal jest oznaczony jako tymczasowa reemisja promocyjna.",
+          "(opis AI) Strona hiway.pl/filmbox: potwierdza obecne dane (3 urządzenia jednocześnie, rejestracja kodem aktywacyjnym na filmboxplus.stream). Strona nie podaje żadnych cen. Zaktualizowano datę sprawdzenia źródła s17."
+        ]
+      }
+    ],
+    "bledy": [
+      "Vectra: Za dużo zmian naraz (20 źródeł), uruchom ręcznie z force=tak"
+    ]
+  },
+  {
     "data": "2026-12-07",
     "operatorzy": [
       {

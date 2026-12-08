@@ -1,14 +1,14 @@
 {
   "operator": "INEA",
   "slug": "inea",
-  "sprawdzono": "2026-11-30",
+  "sprawdzono": "2026-12-08",
   "zrodla": [
     {
       "id": "s1",
-      "tytul": "Wykaz kanałów telewizyjnych INEA, stan na 8.10.2026 (PDF)",
+      "tytul": "Wykaz kanałów telewizyjnych INEA, stan na 1.12.2026 (PDF)",
       "url": "https://www.inea.pl/sites/default/files/2026-05/Wykaz_Kanalow_Telewizyjnych.pdf",
       "typ": "pdf",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s2",
@@ -120,7 +120,7 @@
       "tytul": "HIWAY.pl – FILMBOX",
       "url": "https://hiway.pl/filmbox/",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s18",
@@ -1238,16 +1238,6 @@
         "inea-hfc-select"
       ],
       "uwagi": "kanał gwarantowany (GW) w: inea-start-regio [GPON]; kanał gwarantowany (GW) w: inea-hfc-basic [HFC]"
-    },
-    {
-      "nazwa": "Sundance",
-      "kategoria": "filmy i seriale",
-      "jakosc": "nie podano",
-      "pakiety": [
-        "inea-extra",
-        "inea-hfc-select"
-      ],
-      "uwagi": ""
     },
     {
       "nazwa": "TVN Fabuła",
@@ -2705,16 +2695,6 @@
       "uwagi": "tylko w ofercie GPON (HIWAY), brak w wykazie HFC"
     },
     {
-      "nazwa": "Nuta Gold",
-      "kategoria": "muzyczne",
-      "jakosc": "nie podano",
-      "pakiety": [
-        "inea-extra",
-        "inea-hfc-select"
-      ],
-      "uwagi": ""
-    },
-    {
       "nazwa": "Stingray iConcerts",
       "kategoria": "muzyczne",
       "jakosc": "nie podano",
@@ -2755,16 +2735,6 @@
         "inea-extra",
         "inea-hfc-basic",
         "inea-hfc-economy",
-        "inea-hfc-select"
-      ],
-      "uwagi": ""
-    },
-    {
-      "nazwa": "Nuta.TV",
-      "kategoria": "muzyczne",
-      "jakosc": "nie podano",
-      "pakiety": [
-        "inea-extra",
         "inea-hfc-select"
       ],
       "uwagi": ""
@@ -3271,6 +3241,36 @@
       "jakosc": "nie podano",
       "pakiety": [],
       "uwagi": "dodatek: inea-hbo-max"
+    },
+    {
+      "nazwa": "FilmMania",
+      "kategoria": "filmy i seriale",
+      "jakosc": "nie podano",
+      "pakiety": [
+        "inea-extra",
+        "inea-hfc-select"
+      ],
+      "uwagi": "nowy w wykazie od 1.12.2026"
+    },
+    {
+      "nazwa": "Music Gold",
+      "kategoria": "muzyczne",
+      "jakosc": "nie podano",
+      "pakiety": [
+        "inea-extra",
+        "inea-hfc-select"
+      ],
+      "uwagi": "w wykazie od 1.12.2026 na pozycji dawnego Nuta Gold (prawdopodobna zmiana nazwy)"
+    },
+    {
+      "nazwa": "Music TV",
+      "kategoria": "muzyczne",
+      "jakosc": "nie podano",
+      "pakiety": [
+        "inea-extra",
+        "inea-hfc-select"
+      ],
+      "uwagi": "w wykazie od 1.12.2026 na pozycji dawnego Nuta.TV (prawdopodobna zmiana nazwy)"
     }
   ],
   "dodatki": [
@@ -3772,7 +3772,8 @@
     "Model i system dekodera HIWAY (czy Android TV), dostępność innych aplikacji (Netflix, Disney+, Prime Video, Max) na dekoderze: brak informacji na stronach INEA.",
     "Podstawowa pojemność nagrań (ile godzin w standardzie): nie podano; znane są tylko 14 dni przechowywania i dokupowane opcje.",
     "INEA Online TV: dokładna lista kanałów w aplikacji i poza siecią INEA; strona podaje niespójnie 'prawie 100' i 'ponad 100' kanałów. Brak informacji o nagrywaniu i catch-up w aplikacji oraz o aplikacji na Smart TV.",
-    "Strona HIWAY.pl/filmbox opisuje kanały FilmBox Premium/Extra/Family/Action/Arthouse, a aktualny wykaz z 8.10.2026 wymienia Filmbox+ action/festival/emotion/comedy/hits; przyjęto wykaz.",
+    "Strona HIWAY.pl/filmbox opisuje kanały FilmBox Premium/Extra/Family/Action/Arthouse, a aktualny wykaz z 1.12.2026 wymienia Filmbox+ action/festival/emotion/comedy/hits; przyjęto wykaz.",
+    "Wykaz z 1.12.2026: Sundance, Nuta Gold i Nuta.TV zniknęły, a pojawiły się FilmMania, Music Gold i Music TV na tych samych pozycjach (EXTRA i SELECT w HFC). Przyjęto prawdopodobną zmianę nazwy/zastąpienie, ale nie ma oficjalnego komunikatu. FilmMania w HFC wywnioskowano z liczby kanałów w kategorii.",
     "Dla oferty HFC: nie sprawdzono list kanałów w cennikach operatora lokalnego (Prosat) ani w Gnieźnie, Wrześni i Pobiedziskach (osobny cennik z 9.07.2025).",
     "Wymóg CLASSIC/EXTRA dla HBO + HBO MAX wynika z cennika podstawowego GPON; regulamin promocji Kanały PREMIUM 11.0 tego nie powtarza. Warto potwierdzić u INEA, czy klient z samym START może kupić HBO w promocji.",
     "Plan serwisu CANAL+ online w pakietach (np. czy zawiera 4K) i dokładny plan HBO Max: opisy z landing page INEA, bez potwierdzenia w regulaminie.",

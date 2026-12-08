@@ -1,7 +1,7 @@
 {
   "operator": "Plus",
   "slug": "plus",
-  "sprawdzono": "2026-11-30",
+  "sprawdzono": "2026-12-08",
   "zrodla": [
     {
       "id": "s1",
@@ -1868,21 +1868,20 @@
     "Pełna lista kanałów z CatchUP/reStart i nPVR (osobny PDF nPVR na polsatbox.pl).",
     "Szczegóły „Telewizji Elastycznej” OTT (okres, pakiety).",
     "Czy przy zamówieniu przez Plus (Usługi Łączone) oferowana jest telewizja S (regulamin wymienia tylko oferty M i L).",
-    "Nowa wersja cennika Polsat Box (715), cennika usług dodatkowych (711) i regulaminu Usług Łączonych po 03.11.2026 – 16.11.2026 pod znanym adresem nadal jest cennik z 01.10.2026 (ważny do 03.11.2026 lub do odwołania). Nowszych wersji nie znaleziono, a strona polsatbox.pl/regulaminy-i-cenniki zwracała błąd W500. Dane z 01.10.2026 uznano za obowiązujące do czasu znalezienia nowszych; sprawdzić ponownie.",
-    "Streaming: stopki prawne plus.pl/streaming (16.11.2026) nadal wymieniają Stream 3 i Stream Trio po 30 zł, ważne 1.10–3.11.2026, a nagłówki podają 3-PAK 40 zł i 4-PAK 55 zł. Polsat Box (s23) podaje już Stream 3 za 40 zł i Stream 4 za 55 zł, więc przyjęto 40/55 zł. Regulaminy Stream 2/3/4/Trio z 18.08.2026 są na stronie Plus oznaczone jako archiwalne, a regulaminu aktualnego 3-PAK/4-PAK nie znaleziono. Potwierdzić u konsultanta.",
+    "Nowa wersja cennika Polsat Box (715), cennika usług dodatkowych (711) i regulaminu Usług Łączonych po 03.11.2026 – regulamin Usług Łączonych pod znanym adresem nadal jest w wersji z 01.10.2026 (program do 03.11.2026; sprawdzono 08.12.2026). Nowszych wersji cennika i regulaminu nie znaleziono, a strona polsatbox.pl/regulaminy-i-cenniki zwracała błąd W500. Dane z 01.10.2026 uznano za obowiązujące do czasu znalezienia nowszych; sprawdzić ponownie.",
+    "Streaming: stopki prawne plus.pl/streaming (stan 08.12.2026) podają już Stream 3 i Stream Trio po 40 zł oraz Zestaw 4 Stream 55 zł, zgodnie z nagłówkami (3-PAK 40 zł, 4-PAK 55 zł) i ze stroną Polsat Box (s23). Regulaminy Stream 2/3/4/Trio z 18.08.2026 są na stronie Plus nadal oznaczone jako archiwalne, a regulaminu aktualnego 3-PAK/4-PAK nie znaleziono. Potwierdzić u konsultanta.",
     "Streaming: brak daty końca ofert 3-PAK/4-PAK (Plus i Polsat Box, baner „Tylko teraz”); sprawdzić okres ważności.",
-    "Streaming: ceny pojedynczych serwisów (25 zł przy umowie / 34,99 zł w trakcie umowy, Amazon 15,50 zł) pochodzą ze stron serwisów sprawdzonych 26.10.2026 oraz z cennika 711 (ważnego do 03.11.2026). 16.11.2026 nie udało się ich ponownie otworzyć (limit odczytów), a plus.pl/streaming ani sklep.polsatbox.pl/streaming ich nie podają.",
-    "Streaming: strona plus.pl/amazonprime (kopia z 26.10.2026) nadal pokazywała „Gotowy zestaw 30 zł do 03.11” – nieaktualne wobec plus.pl/streaming z 16.11.2026.",
+    "Streaming: ceny pojedynczych serwisów (25 zł przy umowie / 34,99 zł w trakcie umowy, Amazon 15,50 zł) potwierdzone na stronach serwisów Plus i Polsat Box (Disney+, SkyShowtime, Amazon Prime, Apple TV; stan 08.12.2026) oraz w cenniku 711 (ważnym do 03.11.2026). Strona plus.pl/streaming ani sklep.polsatbox.pl/streaming ich nie podają.",
     "Streaming: ceny Polsat Box za pojedyncze serwisy po 03.11.2026 (Pakiet HBO przy zawarciu umowy, HBO Max, Disney+, SkyShowtime) – nie ma nowego cennika 711; cennik 711 podaje tylko 34,99 zł w trakcie umowy dla HBO.",
     "Streaming: cena zestawów Stream po okresie promocyjnym w Plus – regulaminy odsyłają do Cennika Usług Dodatkowych Plus (nie sprawdzono). Strony streamingu podają tylko, że cena zestawu nie zmienia się od 25. miesiąca.",
     "Streaming: liczba jednoczesnych urządzeń w Polsat Box Go dla klientów TV.",
     "Streaming: żaden serwis wideo nie jest „w cenie” abonamentu Plus; w cenie są tylko Polsat Box Go (w TV Polsat Box) i Eleven (w pakiecie L Polsat Box).",
     "Streaming: ceny 25 zł (pojedynczy serwis) i zestawy 40/55/80 zł działają tylko przy nowej lub przedłużanej umowie min. 24 mies.; dodane w trakcie umowy kosztują 34,99 zł (PBG Sport 40, Premium 30).",
-    "Streaming: strona plus.pl/appletv (stan 26.10) podawała sprzeczne liczby w przypisach (Stream 3 za 40 zł, łącznie od 90 zł); potwierdzić u konsultanta.",
+    "Streaming: stopki plus.pl wymieniają do wyboru w „2 lub 4” pięć pozycji (Disney+, HBO Max, SkyShowtime, Polsat Box Go Premium, Polsat Box Go Sport), a nagłówek mówi o 6 serwisach – nie potwierdzono, czy szóstym jest Apple TV (w danych Apple TV opisano jako dostępny w „2 lub 4”). Potwierdzić u konsultanta.",
     "Streaming: regulamin Stream 4 (Plus) mówi o HBO Max Premium do 24. miesiąca, strony sprzedażowe o planie Standard; dopytać.",
-    "Streaming: pierwszy miesiąc bez opłat jest w cenniku Polsat Box (przy umowie), na stronach Plus brak takiej informacji. Strona zestawów Polsat Box (s23) o nim nie wspomina.",
+    "Streaming: pierwszy miesiąc bez opłat jest w cenniku Polsat Box (przy umowie), na stronach Plus brak takiej informacji. Strona zestawów Polsat Box (s23) i strony serwisów Polsat Box o nim nie wspominają.",
     "Streaming: strona OTT (s4) oferuje przy zamówieniu Amazon Prime, Apple TV, Disney+, HBO + HBO Max, SkyShowtime i FilmBox, ale ceny tych dodatków w OTT i zasady zestawów Stream 3/4 dla OTT nie zostały sprawdzone (czy zestawy obowiązują też przy OTT).",
     "Streaming: nie potwierdzono, czy Player, CANAL+ online i Viaplay da się zainstalować z Google Play na soundbox 4K (wtedy typ 'konto').",
-    "Streaming: pakiet FILMBOX w Polsat Box to kanały; nie wiadomo, czy daje dostęp do aplikacji FilmBox+."
+    "Streaming: pakiet FILMBOX w Polsat Box to kanały (strona wymienia 5 kanałów FILMBOX+ i ich pozycje); nie wiadomo, czy daje dostęp do aplikacji FilmBox+."
   ]
 }

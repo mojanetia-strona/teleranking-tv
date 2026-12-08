@@ -1,7 +1,7 @@
 {
   "operator": "Play",
   "slug": "play",
-  "sprawdzono": "2026-11-30",
+  "sprawdzono": "2026-12-08",
   "zrodla": [
     {
       "id": "s1",
@@ -4118,12 +4118,13 @@
     "Jakość obrazu (SD/HD) kanałów w telewizji internetowej: listy kanałów na play.pl nie podają jakości. Pole \"jakosc\" uzupełniono tylko dla kanałów 4K i kanałów oznaczonych HD w wykazach dla sieci kablowej; pozostałe puste.",
     "Liczba kanałów HD w każdym pakiecie: brak danych w oficjalnych źródłach.",
     "Rozbieżności liczb: MAX Premium lista ok. 232 pozycje vs komunikowane 229; MAX ok. 220 vs 217; PLAY NOW 64 pozycje vs 66. Możliwe liczenie pakietów lub duplikatów (BBC Player 3 razy).",
-    "Dokładny podział kanałów między warianty kablowe Max, Max Plus, Max Premium i Max Premium Plus: PDF-y zawierają wspólne listy, a część pozycji to same logotypy (bez nazwy w tekście). PDF \"Max i Max Plus\" przy odczycie zwracał treść zatytułowaną jak \"Max Premium i Max Premium Plus\".",
+    "Podział kanałów kablowych: wykaz s9 (Max i Max Plus, odczyt 08.12.2026) ma własną, krótszą listę niż wykaz s8 (Max Premium i Max Premium Plus). Brakuje w nim m.in. Cinemax i FILMBOX+. Żaden wykaz nie rozdziela jednak Max od Max Plus ani Max Premium od Max Premium Plus. Wpis \"play-kablowa-max-premium\" w danych pozostaje zbiorczy. Warto rozważyć osobny pakiet kablowy Max. Część pozycji w PDF to same logotypy (bez nazwy w tekście), więc listy są niepełne.",
     "Pełna lista kanałów w sieci kablowej (kanały niegwarantowane i numeracja dekoderów DMC/Mediabox): w PDF-ach numeracji, których nie udało się odczytać (linki bez adresu URL w kodzie strony).",
     "Dekoder TV BOX w ofercie Telewizja Start: model i funkcje (4K, nagrywanie, Android TV) niepotwierdzone.",
-    "Serwis Player: Play wymienia go wśród serwisów dostępnych \"w zależności od pakietu\", ale nie ma go na liście za punkty ani w pakietach.",
+    "Serwis Player: Play wymienia go wśród serwisów dostępnych \"w zależności od pakietu\" (potwierdzone ponownie 08.12.2026), ale nie ma go na liście za punkty ani w pakietach.",
     "Pakiet SkyShowtime w TNG: na liście pokazane kanały SkyShowtime 1 i 2, a progi punktów (20 pkt z reklamami / 30 pkt Standard wg play-internet-tv) odpowiadają planom serwisu SkyShowtime. Nie wiadomo, czy to kanały, serwis, czy oba; nie potwierdzono też, czy osobny „Pakiet SkyShowtime” (kanały) nadal kosztuje 25/30 pkt.",
-    "Pakiet Ukraina: lista na play.pl ma błędne podpisy (w danych strony pojawiają się nazwy kanałów erotycznych przy logotypach 36,6 TV i Star Cinema); skład przyjęto wg logotypów. W marcu 2026 Play podawał 10 kanałów.",
+    "Pakiet Ukraina: lista na play.pl ma błędne podpisy (w danych strony pojawiają się nazwy kanałów erotycznych przy logotypach 36,6 TV i Star Cinema); skład przyjęto wg logotypów. W marcu 2026 Play podawał 10 kanałów (artykuł s10 z 20.03.2026: m.in. Kvartal TV, Star Family, Xsport+).",
+    "Pakiet Ukraina, koszt w TNG: artykuł s10 (20.03.2026) podaje 15 pkt, a w danych jest 20 pkt/mies. wg późniejszego odczytu play.pl. Potwierdzić aktualną wartość oraz cenę w Telewizji MAX (artykuł: 20 zł/mies.).",
     "Paramount Channel (lista MAX) vs Paramount Network (lista TNG): nie wiadomo, czy to ten sam kanał.",
     "Znaczenie przypisu \"3\" na liście kanałów Telewizji Nowej Generacji (lista bez legendy); w pliku pominięto tę flagę dla kanałów z listy TNG.",
     "Limit godzin nagrywarki w chmurze dla poszczególnych ofert: nie podano liczby. Okres przechowywania nagrań: 180 dni (dekoder, Internet + TV) vs 90 dni (opis PLAY NOW) – potwierdzić, czy dotyczy to różnych usług.",
@@ -4132,13 +4133,13 @@
     "Streaming: koszty serwisów w punktach TNG (Netflix 35/50/65, HBO Max 25/35/40, CANAL+ 50, Prime 15, Viaplay 15, Eleven 15, Polsat Sport Premium 15, FilmBox 10) – część potwierdzona na play-internet-tv (od 35 pkt Netflix, od 25 pkt HBO, 15 pkt Prime/Viaplay/Eleven/PSP, 10 pkt FilmBox, 20/30 pkt SkyShowtime), reszta z wcześniejszego odczytu. Brak ceny dokupienia punktów.",
     "Streaming: ceny wariantów HBO Max (Standard/Premium) w Telewizji MAX nie są publikowane ('od 30 zł'); cena Viaplay Total w PLAY NOW i Pakietu Sport w PLAY NOW – nie podano.",
     "Streaming: Telewizja Nowej Generacji daje 45 pkt/mies. w cenie abonamentu (60 zł klienci Play / 70 zł pozostali, 0 zł przez 6 mies., 24 mies. umowy). Netflix Podstawowy, HBO Max, SkyShowtime, Prime, Viaplay, Eleven mieszczą się w puli, więc dla klienta to 'w cenie' (ale jeden serwis zjada większość puli; np. Netflix 35 + Prime 15 = 50 pkt już nie wchodzi).",
-    "Streaming: Netflix – rozbieżność cen: Telewizja MAX to 37 zł/mies. za Plan Podstawowy (2 mies. w prezencie), a strona PLAY NOW podaje 29/43/60 zł. Zapytać, która cena obowiązuje w danym kanale.",
+    "Streaming: Netflix – rozbieżność cen: Telewizja MAX to 37 zł/mies. za Plan Podstawowy (2 mies. w prezencie, potwierdzone na play-telewizja 08.12.2026), a strona PLAY NOW podaje 29/43/60 zł. Zapytać, która cena obowiązuje w danym kanale.",
     "Streaming: MAX Premium – SkyShowtime i Eleven „w cenie”, ale lista kanałów pokazuje kanały linearne. Czy klient dostaje też aplikację SkyShowtime, do potwierdzenia. (FilmBox+: play-internet-tv opisuje pakiet jako 5 kanałów + serwis FILMBOX+.)",
     "Streaming: Eleven Sports – wcześniej strona podawała, że w Internet + Telewizja MAX pakiet jest w cenie przez 12 mies. (promocja dla nowych klientów). Aktualnie play-internet-tv pisze tylko „w cenie abonamentu w wybranych ofertach” lub 25 zł/mies. w MAX. Potwierdzić z konsultantem, czy promocja 12 mies. nadal obowiązuje i w których ofertach.",
     "Streaming: Polsat Sport Premium (do 30.06.2027) i pakiet FilmBox (do 31.12.2026) mają podany termin dostępności; potwierdzić, co po tym terminie (przedłużenie lub wycofanie).",
     "Streaming: Player i Apple TV – brak potwierdzenia, czy da się je mieć (Play wymienia Player w tekście na stronie bez szczegółów).",
     "Streaming: brak aktualnego cennika PDF z cenami dodatków (Pakiety Premium dodatkowo płatne, stan 12.06.2026 – tylko listy kanałów). Ceny dodatków pochodzą ze stron play.pl.",
-    "Oferta Telewizja Start i karta Telewizja MAX Premium: w statycznej treści play.pl/oferta/play-telewizja (odczyt 09.11.2026) widoczne są tylko zakładki Telewizja Nowej Generacji i Telewizja MAX (opis mówi o MAX do 229 kanałów); Start/MAX Premium nie wyłapano, ale nie ma dowodu wycofania, więc dane zostawiono. Okna „Lista kanałów” (modalne) nie były dostępne w odczycie, więc listy kanałów nie zostały ponownie zweryfikowane 09.11.2026.",
-    "Nie ponowiono weryfikacji strony pomocy s5 (zarządzanie kanałami w sieci kablowej) i artykułu s10 (pakiet Ukraina); dane z tych źródeł z 23.10.2026."
+    "Oferta Telewizja Start i karta Telewizja MAX Premium: w statycznej treści play.pl/oferta/play-telewizja (odczyt 08.12.2026) widoczne są tylko zakładki Telewizja Nowej Generacji i Telewizja MAX; Start/MAX Premium nie wyłapano, ale nie ma dowodu wycofania, więc dane zostawiono. Okna „Lista kanałów” (modalne) nie były dostępne w odczycie, więc listy kanałów nie zostały ponownie zweryfikowane.",
+    "Nie ponowiono weryfikacji strony pomocy s5 (zarządzanie kanałami w sieci kablowej); dane z tego źródła z 23.10.2026."
   ]
 }
