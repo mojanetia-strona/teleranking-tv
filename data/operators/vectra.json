@@ -1,7 +1,7 @@
 {
   "operator": "Vectra",
   "slug": "vectra",
-  "sprawdzono": "2026-11-30",
+  "sprawdzono": "2026-12-08",
   "zrodla": [
     {
       "id": "s1",
@@ -22,7 +22,7 @@
       "tytul": "Telewizja cyfrowa - oferta (pakiety Stalowy-Super Film & Sport)",
       "url": "https://www.vectra.pl/oferta-telewizja-cyfrowa",
       "typ": "strona",
-      "sprawdzono": "2026-11-28"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s4",
@@ -50,14 +50,14 @@
       "tytul": "Regulamin Szczegółowy Świadczenia Usługi Telewizji v3.1 (od 13.05.2025), PDF",
       "url": "https://r.e.blueonline.tv/s/vectra-www/uploads/202505130828416822e69920e07/rg02-regulamin-szczegolowy-swiadczenia-uslugi-telewizji-v-3-1.pdf",
       "typ": "regulamin",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s8",
       "tytul": "Regulamin świadczenia usługi TV Smart v2.1.1, PDF",
       "url": "https://r.e.blueonline.tv/s/vectra-www/uploads/202607151246226a5764fe04a5d/rg17-regulamin-swiadczenia-tv-smart-v-2-1-1.pdf",
       "typ": "regulamin",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s9",
@@ -92,14 +92,14 @@
       "tytul": "CANAL+ w Vectrze",
       "url": "https://www.vectra.pl/canal-plus-tv",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s14",
       "tytul": "Superpakiety Internet + Telewizja + Streaming",
       "url": "https://www.vectra.pl/oferta-internet-telewizja-premium",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "s15",
@@ -120,7 +120,7 @@
       "tytul": "Telewizja - strona główna sekcji",
       "url": "https://www.vectra.pl/telewizja",
       "typ": "strona",
-      "sprawdzono": "2026-10-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "st1",
@@ -134,7 +134,7 @@
       "tytul": "Netflix w Vectrze (strona)",
       "url": "https://www.vectra.pl/netflix",
       "typ": "strona",
-      "sprawdzono": "2026-11-23"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "st3",
@@ -148,35 +148,35 @@
       "tytul": "Streaming: strona operatora",
       "url": "https://www.vectra.pl/oferta/11436/",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv2",
       "tytul": "Streaming: strona operatora",
       "url": "https://www.vectra.pl/oferta/11733/",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv3",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (HBO Max)",
       "url": "https://www.vectra.pl/hbo-max",
       "typ": "strona",
-      "sprawdzono": "2026-11-30"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv4",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (Disney+)",
       "url": "https://www.vectra.pl/disney-plus",
       "typ": "strona",
-      "sprawdzono": "2026-11-16"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv5",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (oferta 129 kanałów z Disney+)",
       "url": "https://www.vectra.pl/oferta/12239/",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv6",
@@ -190,14 +190,14 @@
       "tytul": "Streaming: strona operatora (CANAL+)",
       "url": "https://www.vectra.pl/canal-plus",
       "typ": "strona",
-      "sprawdzono": "2026-11-16"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv8",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (oferta 72 kanały + CANAL+ Super Sport)",
       "url": "https://www.vectra.pl/oferta/11509/",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv9",
@@ -215,38 +215,38 @@
     },
     {
       "id": "sv11",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (strona główna)",
       "url": "https://www.vectra.pl/",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv12",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (Więcej rozrywki)",
       "url": "https://www.vectra.pl/wiecej-rozrywki",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv13",
-      "tytul": "Streaming: strona operatora",
+      "tytul": "Streaming: strona operatora (FILMBOX+ Stream)",
       "url": "https://www.vectra.pl/filmbox-plus",
       "typ": "strona",
-      "sprawdzono": "2026-10-26"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv14",
       "tytul": "Streaming: strona operatora (Apple TV)",
       "url": "https://www.vectra.pl/apple-tv",
       "typ": "strona",
-      "sprawdzono": "2026-11-30"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv15",
       "tytul": "Regulamin promocji JZ26 Apple TV 1M BZ 1.0 (02.11.2026–31.01.2027), PDF",
       "url": "https://r.e.blueonline.tv/s/vectra-www/uploads/202610290954386ae309ced4e3b/regulamin-promocji-jz26-apple-tv-1m-bz-1-0.pdf",
       "typ": "regulamin",
-      "sprawdzono": "2026-11-09"
+      "sprawdzono": "2026-12-08"
     },
     {
       "id": "sv16",
@@ -3369,9 +3369,9 @@
       "dostepnosc": "jako płatny dodatek",
       "typ": "platny",
       "krotko": "39,99 zł/mies.",
-      "uwaga": "Black Weeks: 29,99 zł przez 12 mies.; cena stała 39,99 zł",
-      "cena": "Dodatek do telewizji HBO + HBO Max Standardowy: cena stała 39,99 zł/mies., aktywacja 5 zł, bez zobowiązania; HBO + HBO Max Premium 49,99 zł/mies., aktywacja 5 zł. Oferta Black Weeks (vectra.pl/hbo-max, 30.11.2026): HBO + HBO Max Standardowy 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, brak okresu zobowiązania; strona nie podaje daty końca, media piszą o 16-30.11.2026. Telewizja (23 mies.) z HBO Standardowy: 72 kanały 35,00 zł (mies. 1-6), potem 44,99 zł; 128 kanałów 35,00 zł, potem 64,99 zł; 167 kanałów 35,00 zł, potem 74,99 zł (aktywacja 9,99 zł). Cennik: Pakiet HBO Podstawowy 29,99 zł; HBO Max (internet) Podstawowy 29,99 / Standardowy 39,99 / Premium 49,99 zł. Zestawy z internetem z HBO Max Standardowy: 300 Mb/s 35,00 zł (1. mies.), potem 59,99 zł (2-12); 600 Mb/s 35,00 zł, potem 74,99 zł; Internet 1 Gb/s + 168 kanałów 70,00 zł, potem 144,99 zł (bez zobowiązania).",
-      "zasady": "Pakiety telewizji 72/128/167 kanałów mają w zawartości 'HBO Standardowy' (kanały HBO, HBO 2, HBO 3 + biblioteka HBO Max); pakiety 37 i 191 kanałów go nie mają. Strona nie mówi, czy HBO jest na cały okres umowy. W Superofertach Internet+TV HBO Standardowy jest prezentem na 6 mies. za 0 zł, potem wyłączany. Wariant Podstawowy jest w cenniku, ale na stronie HBO nie ma go jako dodatku do kupienia. HBO Standardowy: 2 urządzenia jednocześnie, Full HD, 30 pobrań; Premium: 4 urządzenia, 4K, 100 pobrań.",
+      "uwaga": "Standard 39,99 zł, aktywacja 0 zł; Premium 49,99 zł, aktywacja 5 zł",
+      "cena": "Dodatek do telewizji HBO + HBO Max Standardowy: cena stała 39,99 zł/mies., aktywacja 0 zł (oferta świąteczna, vectra.pl/hbo-max 8.12.2026; wcześniej odczytano 5 zł), bez zobowiązania. HBO + HBO Max Premium 49,99 zł/mies., aktywacja 5 zł. Promocja Black Weeks (29,99 zł/mies. od 1 do 12 miesiąca) nie jest już widoczna na stronie HBO Max (stan 8.12.2026); wcześniej media podawały okres 16-30.11.2026. Wcześniej (odczyt 30.11.2026) strona pokazywała też oferty telewizji (23 mies.) z HBO Standardowy: 72 kanały 35,00 zł (mies. 1-6), potem 44,99 zł; 128 kanałów 35,00 zł, potem 64,99 zł; 167 kanałów 35,00 zł, potem 74,99 zł (aktywacja 9,99 zł). Na stronie z 8.12.2026 widać tylko oferty z internetem. Cennik: Pakiet HBO Podstawowy 29,99 zł; HBO Max (internet) Podstawowy 29,99 / Standardowy 39,99 / Premium 49,99 zł. Zestawy z internetem z HBO Max Standardowy: 300 Mb/s 35,00 zł (1. mies.), potem 59,99 zł (2-12); 600 Mb/s 35,00 zł, potem 74,99 zł; Internet 1 Gb/s + 168 kanałów 70,00 zł, potem 144,99 zł (bez zobowiązania).",
+      "zasady": "Pakiety telewizji 72/128/167 kanałów mają w zawartości 'HBO Standardowy' (kanały HBO, HBO 2, HBO 3 + biblioteka HBO Max); pakiety 37 i 191 kanałów go nie mają. Strona nie mówi, czy HBO jest na cały okres umowy. W Superofertach Internet+TV HBO Standardowy jest prezentem na 6 mies. za 0 zł, potem wyłączany. Wariant Podstawowy (z reklamami, Full HD, 2 urządzenia, 30 pobrań) jest w cenniku i opisany na stronie, ale bez ceny i bez możliwości zakupu jako dodatek. HBO Standardowy: 2 urządzenia jednocześnie, Full HD, 30 pobrań; Premium: 4 urządzenia, 4K UHD i Dolby Atmos, 100 pobrań. Klienci, którzy korzystali z HBO On Demand, mają od 30.11.2025 dostęp tylko przez aplikację HBO MAX. Logowanie przez Strefę Klienta: Moje Usługi, HBO – Telewizja, 'Zaloguj się'. Dla obecnych klientów HBO Max jest dodatek Pakiet Sport od HBO Max (4 kanały sportowe na żywo w serwisie i aplikacji, 2 urządzenia jednocześnie), strona nie podaje ceny.",
       "opis": "",
       "zrodla": [
         "sv2",
@@ -3387,8 +3387,8 @@
       "typ": "platny",
       "krotko": "34,99 zł/mies.",
       "uwaga": "Dla klientów z Internetem Vectry, bez zobowiązania; jest też zestaw 600 Mb/s + 129 kanałów z Disney+ za 94,99 zł",
-      "cena": "Usługa dodatkowa Disney+ Standard: 34,99 zł/mies., aktywacja 0 zł, bez zobowiązania (vectra.pl/disney-plus, kopia z 16.11.2026). SUPEROFERTA Internet do 600 Mb/s + 129 kanałów TV + Disney+ Standardowy: 94,99 zł/mies. od 1 do 12 miesiąca (z rabatami 15 zł), modem 4,99 zł/mies., aktywacja 9,99 zł, bez zobowiązania. Oferta tylko online (strona z 16.11.2026): Internet do 600 Mb/s + 129 kanałów TV z 3 miesiącami Disney+ w prezencie: 65,00 zł/mies. (mies. 1-3), potem 94,99 zł (mies. 4-23), zobowiązanie 23 mies., modem 4,99 zł/mies., aktywacja 9,99 zł. Dopłata do Disney+ Premium 25,00 zł (regulamin).",
-      "zasady": "Oferta łączona: ten sam pakiet 600/129 za 94,99 zł występuje z Netflix albo z Disney+ do wyboru. Dodatek 34,99 zł dla abonentów z umową na usługi podstawowe Vectry (wymaga internetu, TV nie jest wymagana). Aktywacja przez Strefę Klienta, istniejące konto Disney+ można połączyć (chyba że jest w ofercie innego operatora). Rezygnacja z końcem okresu rozliczeniowego, konto Disney+ zostaje. Aplikacja preinstalowana na Vectra 4K BOX/PVR i TV Smart 4K BOX. Dostęp na 2 urządzeniach jednocześnie.",
+      "cena": "Usługa dodatkowa Disney+ Standard: 34,99 zł/mies. od 2. miesiąca (cena za 1. mies. nie jest czytelna na stronie), aktywacja 0 zł, bez zobowiązania (vectra.pl/disney-plus, 8.12.2026, oferta świąteczna). SUPEROFERTA Internet do 600 Mb/s + 129 kanałów TV + Disney+ Standardowy: 94,99 zł/mies. od 1 do 12 miesiąca (z rabatami 15 zł), modem 4,99 zł/mies., aktywacja 9,99 zł, bez zobowiązania. Oferta tylko online (strona z 8.12.2026): Internet do 600 Mb/s + 129 kanałów TV z 3 miesiącami Disney+ w prezencie: 65,00 zł/mies. (mies. 1-3), potem 94,99 zł (mies. 4-23), zobowiązanie 23 mies., modem 4,99 zł/mies., aktywacja 9,99 zł. Dopłata do Disney+ Premium 25,00 zł (regulamin).",
+      "zasady": "Oferta łączona: ten sam pakiet 600/129 za 94,99 zł występuje z Netflix albo z Disney+ do wyboru. Dodatek 34,99 zł dla abonentów z umową na usługi podstawowe Vectry (wymaga internetu, TV nie jest wymagana). Aktywacja: mail z linkiem, Strefa Klienta, 'Aktywuj konto', potem logowanie lub rejestracja w Disney+. Istniejące konto Disney+ można połączyć (chyba że jest w ofercie innego operatora). Rezygnacja z końcem okresu rozliczeniowego, konto Disney+ zostaje. Na TV Smart 4K BOX aplikację instaluje się z Google Play; na Vectra 4K BOX/PVR jest preinstalowana. Dostęp na 2 urządzeniach jednocześnie.",
       "opis": "",
       "zrodla": [
         "sv4",
@@ -3414,14 +3414,15 @@
     {
       "serwis": "Amazon Prime Video",
       "wariant": "",
-      "dostepnosc": "brak",
-      "typ": "brak",
-      "krotko": "",
-      "uwaga": "",
+      "dostepnosc": "integracja w dekoderze (logowanie własnym kontem)",
+      "typ": "konto",
+      "krotko": "Własne konto",
+      "uwaga": "Aplikacja na TV Smart 4K BOX; subskrypcja poza Vectrą",
       "cena": "",
-      "zasady": "Vectra nie oferuje tego serwisu (brak na vectra.pl). Dekoder TV Smart 4K BOX to Android TV z Google Play, w tabeli 'Serwisy streamingowe: Wszystkie', ale aplikacja nie jest wymieniona z nazwy. Dekodery Vectra 4K BOX / PVR nie pozwalają instalować aplikacji. ",
+      "zasady": "Vectra nie sprzedaje subskrypcji Prime Video. Strona oferty (vectra.pl/oferta/11436, 8.12.2026) opisuje dekoder TV Smart 4K BOX (Android TV) jako łączący telewizję z dostępem m.in. do Amazon Prime Video; wymaga własnego konta. Dekodery Vectra 4K BOX / PVR nie pozwalają instalować aplikacji.",
       "opis": "",
       "zrodla": [
+        "sv1",
         "s10"
       ]
     },
@@ -3431,9 +3432,9 @@
       "dostepnosc": "jako płatny dodatek",
       "typ": "platny",
       "krotko": "34,99 zł/mies.",
-      "uwaga": "Black Weeks: 29,99 zł przez 12 mies.; stała 34,99 zł od 2. mies.",
-      "cena": "Usługa dodatkowa Apple TV (obecny klient): cena stała 34,99 zł/mies. od 2. miesiąca, aktywacja 0 zł, bez zobowiązania (vectra.pl/apple-tv); cena za 1. miesiąc nie jest podana na stronie. Oferta Black Weeks (strona z 30.11.2026): 29,99 zł/mies. od 1 do 12 miesiąca, aktywacja 0 zł, brak okresu zobowiązania; strona nie podaje daty końca, media piszą o 16-30.11.2026. Zestawy dla nowych klientów (bez okresu zobowiązania, Okres Podstawowy 12 mies.): Internet do 300 Mb/s + 72 kanały + Apple TV 70,00 zł/mies. (mies. 1-4), potem 84,99 zł (5-12); Internet do 600 Mb/s + 129 kanałów + Apple TV 70,00 zł (1-4), potem 104,99 zł (5-12); Internet do 1 Gb/s + 168 kanałów + Apple TV 70,00 zł (1-4), potem 134,99 zł (5-12). Ceny z rabatami -10 zł (zgody marketingowe) i -5 zł (e-faktura); modem 4,99 zł/mies., aktywacja 9,99 zł.",
-      "zasady": "Usługa świadczona wg Regulaminu Usługi Apple TV. Promocja 'Apple TV 1M' trwa od 02.11.2026 do 31.01.2027 i wymaga umowy lub zmiany umowy na TV cyfrową, internet stacjonarny, TV Smart, telefonię stacjonarną/komórkową lub internet mobilny. Dostęp na 6 urządzeniach jednocześnie. Aktywacja: mail po zamówieniu, w Strefie Klienta 'Połącz konto', zalogowanie się lub założenie konta Apple. Apple TV działa na iOS/Android, dekoderach TV Smart, Smart TV, komputerach i konsolach. Strona pokazuje baner '6 mies. w prezencie' (formularz kontaktowy), ale ikona i regulamin dotyczą 1 miesiąca - niespójne.",
+      "uwaga": "Od 2. mies. 34,99 zł, aktywacja 0 zł; baner: 6 mies. gratis",
+      "cena": "Usługa dodatkowa Apple TV (obecny klient): cena stała 34,99 zł/mies. od 2. miesiąca, aktywacja 0 zł, bez zobowiązania (vectra.pl/apple-tv, 8.12.2026, oferta świąteczna); cena za 1. miesiąc nie jest podana na stronie. Promocja Black Weeks (29,99 zł/mies. od 1 do 12 miesiąca) nie jest już widoczna na stronie. Zestawy dla nowych klientów (bez okresu zobowiązania, Okres Podstawowy 12 mies.): Internet do 300 Mb/s + 72 kanały + Apple TV 70,00 zł/mies. (mies. 1-4), potem 84,99 zł (5-12); Internet do 600 Mb/s + 129 kanałów + Apple TV 70,00 zł (1-4), potem 104,99 zł (5-12); Internet do 1 Gb/s + 168 kanałów + Apple TV 70,00 zł (1-4), potem 134,99 zł (5-12). Ceny z rabatami -10 zł (zgody marketingowe) i -5 zł (e-faktura); modem 4,99 zł/mies., aktywacja 9,99 zł.",
+      "zasady": "Usługa świadczona wg Regulaminu Usługi Apple TV. Promocja 'Apple TV 1M' trwa od 02.11.2026 do 31.01.2027 (umowę można zawrzeć do 14 dni po zakończeniu) i wymaga umowy lub zmiany umowy na TV cyfrową, internet stacjonarny, TV Smart, telefonię stacjonarną/komórkową lub internet mobilny; uczestnik nie może zalegać z płatnościami. Regulamin promocji nie podaje długości prezentu. Dostęp na 6 urządzeniach jednocześnie (chmura rodzinna: do 5 członków rodziny + właściciel). W usłudze m.in. produkcje Apple Original, MLS i Friday Night Baseball, bez reklam. Aktywacja: mail po zamówieniu, w Strefie Klienta 'Połącz konto', zalogowanie się lub założenie konta Apple. Apple TV działa na iOS/Android, wybranych dekoderach Vectry, Smart TV, komputerach i konsolach. Strona pokazuje baner '6 mies. w prezencie' (formularz kontaktowy), a strony ofert 11436/11509/12239 podają '1 miesiąc w prezencie' - niespójne.",
       "opis": "",
       "zrodla": [
         "sv14",
@@ -3447,14 +3448,15 @@
       "dostepnosc": "jako płatny dodatek",
       "typ": "platny",
       "krotko": "od 29 zł/mies.",
-      "uwaga": "Super Sport: 1. mies. 25 zł, potem 69 zł; aktywacja 0 zł",
-      "cena": "Dodatek do telewizji: CANAL+ Seriale i Filmy 29,00 zł/mies. od 1 miesiąca, aktywacja 10 zł, bez zobowiązania. CANAL+ Super Sport: 25 zł za 1. miesiąc, od 2. miesiąca 69,00 zł/mies., aktywacja 0 zł, bez zobowiązania (strona z 16.11.2026). Cennik (ceny standardowe): Seriale i Filmy 49,00 zł, Super Sport 99,00 zł. Zestawy: Internet 600 Mb/s + 129 kanałów + Seriale i Filmy 69,99 zł (mies. 1-3), potem 94,99 zł (4-23), zobowiązanie 23 mies. ('3 miesiące Canal+ w prezencie'); Internet 300 Mb/s + 72 kanały + Super Sport 79,99 zł (1-6), potem 114,99 zł (7-12), bez zobowiązania; wcześniej odnotowany zestaw Internet 300 Mb/s + 37 kanałów + Super Sport 94,99 zł (1-12) nie jest już widoczny na vectra.pl/canal-plus (stan 2.11.2026).",
-      "zasady": "Abonenci pakietów CANAL+ mogą korzystać z treści CANAL+ online. Regulamin promocji Premium wymienia też CANAL+ Online Seriale i Filmy / Super Sport jako usługę dodatkową dla klientów z samym internetem, ale cen online na stronie nie ma. Kanał 4K wymaga TV Smart 4K BOX. Ceny 29/69 zł to promocja (cennik 49/99 zł), regulamin promocji wskazuje okres zobowiązania z Informacji Przedumownych. Oferta Super Sport za 25 zł w 1. miesiącu jest widoczna na stronie, regulaminu tej konkretnej promocji nie zweryfikowano. Strona (9.11.2026): do 2 równoczesnych streamów, także poza domem.",
+      "uwaga": "Super Sport 69 zł od 2. mies.; Seriale i Filmy aktywacja 0 zł",
+      "cena": "Dodatek do telewizji: CANAL+ Seriale i Filmy 29,00 zł/mies., aktywacja 0 zł (oferta świąteczna na vectra.pl/canal-plus, 8.12.2026; wcześniej odczytano 10 zł), bez zobowiązania. CANAL+ Super Sport: od 2. miesiąca 69,00 zł/mies. (potwierdzają oferty 12239 i 11509 z 8.12.2026), aktywacja 0 zł, bez zobowiązania. Cena 25 zł za 1. miesiąc odczytana wcześniej (16.11.2026) nie jest widoczna na obecnej stronie. Cennik (ceny standardowe): Seriale i Filmy 49,00 zł, Super Sport 99,00 zł. Zestawy: Internet 600 Mb/s + 129 kanałów + Seriale i Filmy 69,99 zł (mies. 1-3), potem 94,99 zł (4-23), zobowiązanie 23 mies. ('3 miesiące Canal+ w prezencie'); Internet 300 Mb/s + 72 kanały + Super Sport 79,99 zł (1-6), potem 114,99 zł (7-12), bez zobowiązania, aktywacja 9,99 zł, modem 4,99 zł (oferta 11509, 8.12.2026); wcześniej odnotowany zestaw Internet 300 Mb/s + 37 kanałów + Super Sport 94,99 zł (1-12) nie jest już widoczny na vectra.pl/canal-plus (stan 2.11.2026).",
+      "zasady": "Abonenci pakietów CANAL+ (Select, Prestiż, Prestiż 4K, Seriale i Filmy, Super Sport) mogą korzystać z serwisu streamingowego CANAL+; aktywacja w Strefie Klienta (Usługi Dodatkowe / Serwis Canal+ lub Telewizja / CANAL+ Select, 'Więcej', 'Aktywuj konto') i link aktywacyjny od CANAL+. Do działania serwisu wystarczy internet, min. 1 Mb/s (zalecane 8 Mb/s, 25 Mb/s dla UHD). Urządzenia: przeglądarka (Windows, Mac), aplikacje iOS/Android, Smart TV (Android TV, Tizen, webOS), CANAL+ BOX 4K, Apple TV 4K, Chromecast, Mi Box, Fire TV. Do 2 równoczesnych streamów, także poza domem. W UE można korzystać, ale usługę trzeba wykupić w Polsce i płacić z polskiego konta. Regulamin promocji Premium wymienia też CANAL+ Online Seriale i Filmy / Super Sport jako usługę dodatkową dla klientów z samym internetem, ale cen online na stronie nie ma. Kanał 4K wymaga TV Smart 4K BOX. Ceny 29/69 zł to promocja (cennik 49/99 zł), regulamin promocji wskazuje okres zobowiązania z Informacji Przedumownych. Regulaminu promocji 25 zł w 1. miesiącu nie zweryfikowano.",
       "opis": "",
       "zrodla": [
         "sv7",
         "sv8",
-        "s9"
+        "s9",
+        "sv5"
       ]
     },
     {
@@ -3480,10 +3482,11 @@
       "krotko": "Płatność przez rachunek Vectry",
       "uwaga": "Cena nie podana na vectra.pl; aktywacja w Strefie Klienta",
       "cena": "Brak ceny na stronie vectra.pl/player.",
-      "zasady": "Opłatę za Player można doliczyć do rachunku Vectry, płatność pobierana automatycznie. Jedno konto, 5 profili, 2 urządzenia jednocześnie; pakiet LIVE TV ponad 20 kanałów. Aktywacja przez Strefę Klienta (ebok). (część informacji niepotwierdzona w oficjalnych źródłach)",
+      "zasady": "Opłatę za Player można doliczyć do rachunku Vectry, płatność pobierana automatycznie. Jedno konto, 5 profili, 2 urządzenia jednocześnie; pakiet LIVE TV ponad 20 kanałów. Aktywacja przez Strefę Klienta (ebok). Player jest też na liście serwisów na vectra.pl/wiecej-rozrywki (8.12.2026), bez szczegółów. (część informacji niepotwierdzona w oficjalnych źródłach)",
       "opis": "",
       "zrodla": [
-        "sv9"
+        "sv9",
+        "sv12"
       ]
     },
     {
@@ -3493,13 +3496,15 @@
       "typ": "platny",
       "krotko": "19,99 zł/mies.",
       "uwaga": "Dodatek do TV, aktywacja 10 zł; w Superofertach 6 mies. gratis",
-      "cena": "Dodatek do telewizji Eleven Sports: 19,99 zł/mies., aktywacja 10 zł, bez zobowiązania. Cennik (ceny standardowe): Pakiet ELEVEN 30,18 zł, Eleven Online 30,18 zł, aktywacja 10 zł. Zestaw Internet 600 Mb/s + 129 kanałów + HBO Standardowy + Eleven Sports: 94,99 zł/mies. (mies. 1-11).",
+      "cena": "Dodatek do telewizji Eleven Sports: 19,99 zł/mies., aktywacja 10 zł, bez zobowiązania (oferty 12239 i 11509 z 8.12.2026 potwierdzają 19,99 zł/mies.). Cennik (ceny standardowe): Pakiet ELEVEN 30,18 zł, Eleven Online 30,18 zł, aktywacja 10 zł. Zestaw Internet 600 Mb/s + 129 kanałów + HBO Standardowy + Eleven Sports: 94,99 zł/mies. (mies. 1-11).",
       "zasady": "5 kanałów Eleven Sports (w tym Eleven Sports 1 4K). W Superofertach Internet+TV Eleven 'w prezencie na 6 miesięcy za 0 zł/mies., potem ulega wyłączeniu'. Eleven Online jako usługa dodatkowa dla klientów z internetem jest w regulaminie promocji, ale cena online nie jest na stronie. Cena 19,99 zł to promocja, cennik 30,18 zł.",
       "opis": "",
       "zrodla": [
         "sv10",
         "sv11",
-        "s9"
+        "s9",
+        "sv5",
+        "sv8"
       ]
     },
     {
@@ -3510,7 +3515,7 @@
       "krotko": "",
       "uwaga": "",
       "cena": "",
-      "zasady": "Viaplay nie występuje na vectra.pl (ani w ofercie, ani na liście aplikacji dekoderów). Poprzednie dane ('aplikacja na TV Smart 4K BOX') nie mają potwierdzenia w źródłach operatora.",
+      "zasady": "Viaplay nie występuje na vectra.pl (ani w ofercie, ani na liście aplikacji dekoderów ani na stronie Więcej rozrywki z 8.12.2026). Poprzednie dane ('aplikacja na TV Smart 4K BOX') nie mają potwierdzenia w źródłach operatora.",
       "opis": "",
       "zrodla": [
         "sv12"
@@ -3523,8 +3528,8 @@
       "typ": "platny",
       "krotko": "14,99 zł/mies.",
       "uwaga": "FILMBOX+ Stream, aktywacja 10 zł, bez zobowiązania",
-      "cena": "Pakiet FILMBOX+ Stream: 14,99 zł/mies. (dodatek do telewizji i usługa dodatkowa), aktywacja 10 zł, bez zobowiązania. Cennik: Pakiet FILMBOX 15,04 zł.",
-      "zasady": "Dostęp do serwisu streamingowego z wybranymi kanałami FilmBox, 15 kanałów na żywo, 3 urządzenia jednocześnie. Dostępny jako dodatek do TV oraz jako usługa dodatkowa (np. do internetu).",
+      "cena": "Pakiet FILMBOX+ Stream: 14,99 zł/mies. od 1. miesiąca (dodatek do telewizji i usługa dodatkowa), aktywacja 10 zł, bez zobowiązania. Cennik: Pakiet FILMBOX 15,04 zł.",
+      "zasady": "Serwis streamingowy z tysiącami tytułów i 15 kanałami na żywo, 3 urządzenia jednocześnie. Dostępny na TV Smart 4K BOX, www.filmboxplus.com, w aplikacji mobilnej (Android, iOS) i na Smart TV (Android TV, Samsung Tizen od 2018, LG webOS od 2016). Możliwe pobieranie tytułów offline i profil z kontrolą rodzicielską. Można korzystać na terenie UE. Aktywacja trzema sposobami: Strefa Klienta (Moje usługi, 'Aktywuj konto'), mail aktywacyjny od Vectry albo app.filmbox.com/pl/index/operators/vectra. Klient z samym pakietem kanałów FILMBOX+ musi zmienić pakiet na taki z serwisem Stream (infolinia lub salon). Dostępny jako dodatek do TV oraz jako usługa dodatkowa (np. do internetu).",
       "opis": "",
       "zrodla": [
         "sv13"
@@ -3694,7 +3699,7 @@
     },
     {
       "pytanie": "Czy Netflix może być w abonamencie?",
-      "odpowiedz": "Tak, w Superpakietach internet + TV (129 kanałów) Netflix (plan Podstawowy) lub Disney+ Standard jest w cenie na czas umowy. Obecny klient może też dokupić sam Netflix: cena stała 37 zł/mies., w promocji Black Weeks 29,99 zł przez 12 mies. (bez zobowiązania).",
+      "odpowiedz": "Tak, w Superpakietach internet + TV (129 kanałów) Netflix (plan Podstawowy) lub Disney+ Standard jest w cenie na czas umowy. Obecny klient może też dokupić sam Netflix: cena stała 37 zł/mies., bez zobowiązania. Promocja Black Weeks (29,99 zł przez 12 mies.) nie jest już widoczna na stronach Vectry. Przed ofertą klientowi sprawdź aktualną cenę w Strefie Klienta lub na vectra.pl/netflix.",
       "zrodla": [
         "s14",
         "st2"
@@ -3702,7 +3707,7 @@
     },
     {
       "pytanie": "Czy mogę dokupić Apple TV?",
-      "odpowiedz": "Tak. Obecny klient dokupuje Apple TV w Strefie Klienta: cena stała 34,99 zł/mies. od 2. miesiąca, a w promocji Black Weeks 29,99 zł/mies. od 1 do 12 miesiąca (aktywacja 0 zł, bez zobowiązania), na 6 urządzeniach jednocześnie. Nowi klienci mogą wybrać zestawy Internet + TV z Apple TV (promocja 02.11.2026-31.01.2027). Czas prezentu (1 czy 6 mies.) trzeba potwierdzić, bo źródła są niespójne. Przed ofertą klientowi sprawdź, czy Black Weeks nadal trwa.",
+      "odpowiedz": "Tak. Obecny klient dokupuje Apple TV w Strefie Klienta: cena stała 34,99 zł/mies. od 2. miesiąca, aktywacja 0 zł, bez zobowiązania, na 6 urządzeniach jednocześnie. Promocja Black Weeks (29,99 zł) nie jest już widoczna na stronie. Nowi klienci mogą wybrać zestawy Internet + TV z Apple TV (promocja 02.11.2026-31.01.2027). Czas prezentu (1 czy 6 mies.) trzeba potwierdzić, bo strona Apple TV (baner 6 mies.) i strony ofert (1 mies.) są niespójne.",
       "zrodla": [
         "sv14",
         "sv15",
@@ -3773,33 +3778,39 @@
     "Nagrywanie w chmurze TV Smart: limit godzin niespójny (10 h vs 100 h na stronie dekoderów), czas przechowywania nieznany.",
     "Super Film & Sport: dokładny skład (189/190/191 kanałów w różnych źródłach) - przypisanie kanałów w 'kanaly' wyprowadzone z opisu na vectra.pl/pakiety-tv (Platynowy + HBO + FilmBox+ + Sport na Ostro), nie z wykazu IN01p. Strona Pakietów Premium (30.11.2026) mówi też o serwisie Max w wariancie Premium w tym pakiecie - nie sprawdzono tego w cenniku ani regulaminie.",
     "TV Smart: liczby kanałów w ofercie (41/81/125) nie zgadzają się z wykazem IN16 v1.31 (27/66/110) ani ze stroną vectra.pl/pakiety-tv z 30.11.2026 (27/61/104; HD 24?/58/90) - nie potwierdzono, skąd różnice.",
-    "Liczby kanałów HD w kablówce: strona vectra.pl/pakiety-tv (30.11.2026) podaje 33/59/105/135/156 HD (Stalowy/Srebrny/Złoty/Platynowy/Super Film&Sport), a w danych jest 35/60/109/143/160 (z wykazu EPG IN01 2.27). Nie rozstrzygnięto, które są aktualne.",
+    "Liczby kanałów HD w kablówce: strona vectra.pl/pakiety-tv (30.11.2026) podaje 33/59/105/135/156 HD (Stalowy/Srebrny/Złoty/Platynowy/Super Film&Sport), a w danych jest 35/60/109/143/160 (z wykazu EPG IN01 2.27). Strona oferty vectra.pl/oferta/11733 (8.12.2026) podaje dla Srebrnego 59 kanałów HD i 52 kanały w TV Smart GO. Nie rozstrzygnięto, które liczby są aktualne.",
     "TV Smart: czy wymaga internetu Vectry (regulamin telewizji pkt 5.2 dla dekodera Smart: tak; regulamin TV Smart: tylko min. 10/25 Mb/s) - niespójne.",
     "Lista Smart TV (Samsung, LG, Android TV) obsługujących aplikację TV Smart GO - niepodana.",
     "Kategorie i jakość kanałów przyjęto z wykazu EPG IN01 2.27 (kwiecień 2026); kanały spoza tego wykazu (np. FilmBox+, Echo24, kanały ukraińskie) skategoryzowano wg nazwy. Część kanałów SD w EPG może być nadawana w HD.",
+    "Nazwy kanałów muzycznych w Platynowym: listy kanałów na stronach ofert (vectra.pl/hbo-max, vectra.pl/apple-tv, 8.12.2026) pokazują MUSIC TV HD i MUSIC GOLD HD w miejscu, gdzie wykaz IN01p v1.102 ma NUTA.TV i NUTA GOLD. Prawdopodobna zmiana nazw, ale niepotwierdzona w wykazie PDF; w danych zostawiono NUTA.TV i NUTA GOLD. Sprawdzić w nowszym wykazie.",
     "HBO w Złotym/Platynowym: strona oferty podaje HBO w cenie, ale wykaz IN01p traktuje HBO jako osobny pakiet - prawdopodobnie element promocji, warto sprawdzić w regulaminie promocji.",
-    "Pakiet 'Ostry' (20 kanałów) widoczny na vectra.pl/pakiety-tv - brak pełnej listy kanałów i relacji do Sport na Ostro.",
+    "Pakiet 'Ostry': vectra.pl/pakiety-tv podaje 20 kanałów (14 sportowych + 6 dla dorosłych), a vectra.pl/oferta/11436 i oferta/12239 (8.12.2026) 'aż 18 kanałów' (widocznych na liście ok. 14, m.in. Eurosport 1-2, Polsat Sport 1-2, Eleven Sports 2, Dorcel XXX, Private TV); oferta/12239 podaje przy nim 29,99 zł/mies. Pełna lista i relacja do Sport na Ostro (15 kanałów) niepotwierdzone.",
     "Oferta Vectry w sieciach przejętych (np. Multimedia Polska) - nie potwierdzono, czy lineup jest identyczny we wszystkich sieciach.",
-    "Strony vectra.pl czytane przez pośredni fetch (nie bezpośrednio w przeglądarce) - warto zweryfikować w przeglądarce. 30.11.2026 odczytano: hbo-max, apple-tv, pakiety-tv, oferta-telewizja-internetowa, wykaz IN16. Z pamięci podręcznej: netflix (23.11), oferta-telewizja-cyfrowa (28.11), disney-plus i canal-plus (16.11, przed startem Black Weeks, więc mogą nie pokazywać aktualnych promocji).",
-    "Streaming: Black Weeks - oficjalne strony Netflix, HBO Max i Apple TV pokazują 29,99 zł/mies. od 1 do 12 miesiąca dla obecnych klientów (bez daty końca na stronie). Media (wirtualnemedia.pl, satkurier.pl, telepolis.pl, android.com.pl) podają okres 16-30.11.2026, a wirtualnemedia.pl także 11-miesięczny okres zobowiązania, co jest sprzeczne ze stroną (brak okresu zobowiązania). Nie znaleziono regulaminu tej promocji (prawdopodobnie regulamin-promocji-jz26-svod-bf-bz-1-0.pdf z 13.11.2026, linkowany ze strony HBO, nie dało się go wczytać). Zweryfikować, czy promocja nadal trwa po 30.11, po jakim czasie wraca cena stała i czy jest zobowiązanie.",
-    "Streaming: Disney+ Standardowy w Black Weeks - media podają 29,99 zł zamiast 34,99 zł; strona vectra.pl/disney-plus (kopia z 16.11.2026) tego nie pokazuje. Nie wpisano jako faktu.",
-    "Streaming: CANAL+ Super Sport w Black Weeks - media podają 55,99 zł (satkurier.pl: zamiast 64,99 zł), a strona vectra.pl/canal-plus (kopia z 16.11.2026) podaje 25 zł za 1. mies., potem 69 zł. Ceny niespójne, nie wpisano jako faktu; sprawdzić aktualną stronę i regulamin.",
-    "Streaming: Disney+ - oferta 'Tylko online' (3 mies. Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł, zobowiązanie 23 mies.) widoczna na kopii strony z 16.11.2026; sprawdzić, czy nadal obowiązuje.",
-    "Streaming: nowe dokumenty linkowane na stronach Vectry, nie wczytane: regulamin-promocji-jz26-svod-bf-bz (13.11.2026), rg01 Regulamin świadczenia usług v3.2 (17.11.2026), rg27 Regulamin usługi Apple TV v1.0 (30.10.2026), rg22 Regulamin usługi CANAL+ Online v2.1, regulamin usługi HBO Max/MAX v2.1, regulamin-promocji-wl26-spec-p-es-23 (30.10.2026), regulamin-promocji-wl26-premium-eleven-css (15.09.2026), regulamin-promocji-wl25-core-ott (30.10.2026).",
-    "Streaming: ceny CANAL+ niespójne – strona canal-plus: Seriale i Filmy 29 zł, Super Sport 69 zł (od 2. mies., 1. mies. 25 zł); cennik CN02 v1.44 (05.2026): 49 zł i 99 zł. Przyjęto stronę (nowsza; potwierdzona 9.11.2026 i na kopii z 16.11.2026).",
-    "Streaming: CANAL+ Super Sport '1 miesiąc za 25 zł' i aktywacja 0 zł - nie znaleziono regulaminu tej promocji, brak daty końca; sprawdzić w regulaminie (m.in. regulamin-promocji-wl26-spec-p-es-23 z 30.10.2026 i jz24-premium-std-bz-2-0 z 26.10.2026, niewczytane).",
+    "Strony vectra.pl czytane przez pośredni fetch (nie bezpośrednio w przeglądarce) - warto zweryfikować w przeglądarce. 8.12.2026 odczytano: oferta-telewizja-cyfrowa, telewizja, netflix, canal-plus-tv, oferta-internet-telewizja-premium, oferta/11436, oferta/11733, oferta/12239, oferta/11509, hbo-max, disney-plus, canal-plus, apple-tv, filmbox-plus, wiecej-rozrywki, strona główna oraz regulamin promocji JZ26 Apple TV 1M. 30.11.2026 odczytano: pakiety-tv, oferta-telewizja-internetowa, wykaz IN16.",
+    "Streaming: Black Weeks - w listopadzie strony Netflix, HBO Max i Apple TV pokazywały 29,99 zł/mies. od 1 do 12 miesiąca dla obecnych klientów (bez daty końca na stronie). Media (wirtualnemedia.pl, satkurier.pl, telepolis.pl, android.com.pl) podawały okres 16-30.11.2026, a wirtualnemedia.pl także 11-miesięczny okres zobowiązania, co było sprzeczne ze stroną. Na stronach HBO Max, Apple TV, Disney+ i CANAL+ z 8.12.2026 cen Black Weeks już nie ma, jest 'Oferta świąteczna'; w wpisach HBO Max i Apple TV promocję usunięto. Wpis Netflix (pole potwierdzil) zostawiono bez zmian, mimo że strona vectra.pl/netflix z 8.12.2026 też nie pokazuje 29,99 zł. Nie znaleziono regulaminu promocji (prawdopodobnie regulamin-promocji-jz26-svod-bf-bz-1-0.pdf z 13.11.2026, nie dało się go wczytać). Zweryfikować, czy promocja zakończyła się 30.11.",
+    "Streaming: Netflix - strona vectra.pl/netflix z 8.12.2026 nie zawiera już ceny Black Weeks 29,99 zł. Przy dodatku widać 37,00 zł z dopiskiem 'od 2' i aktywację 0 zł; cena za 1. miesiąc nie jest czytelna. Przed rozmową z klientem sprawdzić aktualną cenę w przeglądarce (czy 37 zł od 1. czy od 2. miesiąca, czy 1. miesiąc jest tańszy).",
+    "Streaming: Disney+ Standardowy w Black Weeks - media podawały 29,99 zł zamiast 34,99 zł; strona vectra.pl/disney-plus nie pokazywała tego ani 16.11.2026, ani 8.12.2026. Nie wpisano jako faktu. Cena za 1. miesiąc przy dopisku 'od 2' nie jest czytelna.",
+    "Streaming: CANAL+ Super Sport w Black Weeks - media podawały 55,99 zł (satkurier.pl: zamiast 64,99 zł), a strona vectra.pl/canal-plus z 16.11.2026 podawała 25 zł za 1. mies., potem 69 zł. Na stronie z 8.12.2026 widać tylko 'od 2' (69 zł wg ofert 12239/11509). Cena za 1. miesiąc niepotwierdzona; sprawdzić aktualną stronę i regulamin.",
+    "Streaming: Disney+ - oferta 'Tylko online' (3 mies. Disney+ w prezencie, 65 zł w mies. 1-3, potem 94,99 zł, zobowiązanie 23 mies.) jest widoczna na vectra.pl/disney-plus i vectra.pl/oferta-internet-telewizja-premium (8.12.2026); data końca niepodana, sprawdzić regulamin.",
+    "Streaming: nowe dokumenty linkowane na stronach Vectry, nie wczytane: regulamin-promocji-jz26-svod-bf-bz (13.11.2026), rg01 Regulamin świadczenia usług v3.2 (17.11.2026; strony z 8.12.2026 linkują wersję 'od 13.08.2026'), rg27 Regulamin usługi Apple TV v1.0 (30.10.2026), rg22 Regulamin usługi CANAL+ Online v2.1, regulamin usługi HBO Max/MAX v2.1, regulamin-promocji-wl26-spec-p-es-23 (30.10.2026), regulamin-promocji-wl26-premium-eleven-css (15.09.2026), regulamin-promocji-wl25-core-ott (30.10.2026).",
+    "Streaming: ceny CANAL+ niespójne – strona canal-plus: Seriale i Filmy 29 zł, Super Sport 69 zł od 2. mies.; cennik CN02 v1.44 (05.2026): 49 zł i 99 zł. Przyjęto stronę (nowsza; potwierdzona na ofertach 11436, 12239 i 11509 z 8.12.2026).",
+    "Streaming: CANAL+ Seriale i Filmy - aktywacja: strona canal-plus z 8.12.2026 pokazuje 0 zł (oferta świąteczna), wcześniejsze odczyty podawały 10 zł (10 zł przy ofertach 12239/11509 stoi obok Sport na Ostro). Potwierdzić kwotę aktywacji u konsultanta.",
+    "Streaming: CANAL+ Super Sport '1 miesiąc za 25 zł' - nie znaleziono regulaminu tej promocji, brak daty końca, na stronie z 8.12.2026 niewidoczne; sprawdzić w regulaminie (m.in. regulamin-promocji-wl26-spec-p-es-23 z 30.10.2026 i jz24-premium-std-bz-2-0 z 26.10.2026, niewczytane).",
     "Streaming: zestaw Internet 300 Mb/s + 37 kanałów + Super Sport 94,99 zł nie jest widoczny na vectra.pl/canal-plus (2.11, 9.11 i 16.11.2026) - sprawdzić, czy oferta jeszcze obowiązuje.",
-    "Streaming: cena Disney+ jako osobnej usługi: strona vectra.pl/disney-plus podaje 34,99 zł/mies., aktywacja 0 zł, bez zobowiązania (zgodne z danymi); cennik CN02 nie wymienia Disney+.",
+    "Streaming: cena Disney+ jako osobnej usługi: strona vectra.pl/disney-plus podaje 34,99 zł/mies. (od 2. miesiąca), aktywacja 0 zł, bez zobowiązania; cennik CN02 nie wymienia Disney+.",
     "Streaming: Regulamin Usługi Netflix Vectry (cena planów Standard/Premium jako dodatku, rezygnacja) – nie odnaleziono PDF; ceny ofert z Netflix z odczytu strony (kwoty trudne do odczytania, 94 vs 99 zł).",
     "Streaming: Netflix i Disney+ to NIE 'w cenie': są tylko w ofertach łączonych Internet+TV 129 kanałów (ten sam pakiet za 94,99 zł z Netflix, z Disney+ albo z HBO+Eleven).",
     "Streaming: HBO Standardowy jest w zawartości pakietów TV 72/128/167 kanałów, ale strona nie mówi, czy na cały okres umowy. Potwierdzić u konsultanta.",
-    "Streaming: Na stronie HBO nie ma dodatku 'Podstawowy' ani 'samego HBO Max do internetu' z cenami; są tylko w cenniku (29,99/39,99/49,99). Strona HBO pokazuje też 'Pakiet Sport od HBO Max' (4 kanały sportowe w serwisie, dla obecnych klientów HBO Max) - bez ceny i warunków, nie zbadano.",
-    "Streaming: Eleven: obecnie 19,99 zł/mies., aktywacja 10 zł (potwierdzone 2.11.2026; 30,18 zł to cena cennikowa). CANAL+ 29/69 zł to ceny promocyjne (cennik 49/99 zł) - zapytać, czy jest zobowiązanie i do kiedy trwa promocja.",
-    "Streaming: Oferta 11434 (600 Mb/s + 129 kan. + HBO + Eleven, 94,99 zł): strona pokazuje zobowiązanie 11 mies., a podpięty regulamin mówi 23 mies. Niejasne.",
-    "Streaming: Viaplay, Prime Video, SkyShowtime, Polsat Box Go: brak w ofercie Vectry. TV Smart 4K BOX ma Google Play ('Serwisy streamingowe: Wszystkie'), ale konkretne aplikacje nie są wymienione. Vectra 4K BOX nie pozwala instalować aplikacji.",
+    "Streaming: Na stronie HBO nie ma dodatku 'Podstawowy' (z reklamami) z ceną ani 'samego HBO Max do internetu'; ceny są tylko w cenniku (29,99/39,99/49,99). Pakiet Sport od HBO Max (4 kanały sportowe na żywo w HBO Max, 2 urządzenia, tylko dla obecnych klientów HBO Max) jest na stronie HBO bez ceny i warunków - nie zbadano.",
+    "Streaming: Eleven: obecnie 19,99 zł/mies., aktywacja 10 zł (potwierdzone 2.11 i 8.12.2026; 30,18 zł to cena cennikowa). CANAL+ 29/69 zł to ceny promocyjne (cennik 49/99 zł) - zapytać, czy jest zobowiązanie i do kiedy trwa promocja.",
+    "Streaming: Oferta 11434 (600 Mb/s + 129 kan. + HBO + Eleven, 94,99 zł): strona pokazuje zobowiązanie 11 mies., a podpięty regulamin mówi 23 mies. Niejasne. Strona 11436 i 12239 (8.12.2026) pokazują tę samą ofertę z 'Brak okresu zobowiązania'.",
+    "Streaming: Viaplay, SkyShowtime, Polsat Box Go: brak w ofercie Vectry. TV Smart 4K BOX ma Google Play ('Serwisy streamingowe: Wszystkie'), ale konkretne aplikacje poza Netflix, HBO GO i Amazon Prime Video nie są wymienione. Vectra 4K BOX nie pozwala instalować aplikacji. Amazon Prime Video i HBO GO wymienia z nazwy strona oferty 11436 (8.12.2026) jako dostępne na TV Smart 4K BOX; sprawdzić, czy dotyczy to bieżących aplikacji (HBO Max zamiast HBO GO).",
     "Streaming: Player: Vectra umożliwia płatność przez rachunek, ale bez ceny na stronie.",
-    "Streaming: Superoferta z prezentami HBO/Eleven (regulamin WL26 2P SPEC BAU BZ) obowiązywała 01.10-02.11.2026. Kopie stron Netflix (23.11.2026) i Disney+ (16.11.2026) nadal pokazują ofertę 600 Mb/s + 129 kanałów 94,99 zł z prezentami HBO/Eleven na 6 mies., a strona HBO (30.11.2026) już jej nie pokazuje. Nie ma potwierdzenia, czy oferta nadal obowiązuje - zweryfikować przed podaniem klientowi.",
-    "Streaming: Apple TV - strona pokazuje baner '6 mies. w prezencie' (formularz), a ikona oferty i regulamin promocji (JZ26 Apple TV 1M BZ) wskazują 1 miesiąc; cena za 1. miesiąc dodatku (poza Black Weeks) nie jest podana (34,99 zł 'od 2 miesiąca'). Regulamin szczegółowy usługi Apple TV (RG27 v1.0, 30.10.2026) nie został wczytany - sprawdzić zasady rezygnacji i zgodność z promocją 'Paczka 2P AT'.",
-    "Plik 'plansze-www-zmiany-w-ofercie-kanalowej.pdf' (vectra.pl/media/pobierz/12481) to skan obrazkowy. Przejrzano OCR pierwszych 6 plansz (m.in. Eurosport 3/4 od 15.09.2026, koniec Dolce Vita TV 31.07.2026). Pozostałe plansze (łącznie 103) nie zostały sprawdzone, więc zmian po wykazie IN01p v1.102 nie można wykluczyć."
+    "Streaming: nowe serwisy na vectra.pl/wiecej-rozrywki (8.12.2026) bez opisu i cen: TVN24+, GO ON, AXA; w menu Rozrywka jest też Blacknut (gry). Nie wpisano ich do 'streaming', bo na stronie nie ma żadnych zasad ani cen. Sprawdzić ich oferty, ceny i warunki.",
+    "Strona główna vectra.pl (8.12.2026): promocje 'Mundial 30 dni za darmo!', 'Oglądaj kiedy chcesz z dekoderem z nagrywarką! 12 mies. za 0 zł' i 'Świąteczna okazja' z odliczaniem. Strona nie podaje szczegółów (co dokładnie jest za 0 zł, dla jakich pakietów, warunki). Nie wpisano jako faktu; sprawdzić regulamin.",
+    "Streaming: Superoferta z prezentami HBO/Eleven (regulamin WL26 2P SPEC BAU BZ) obowiązywała 01.10-02.11.2026. Strony z 8.12.2026 (oferta/11436, oferta/12239, strona główna, netflix, oferta-internet-telewizja-premium) nadal pokazują ofertę 600 Mb/s + 129 kanałów 94,99 zł z prezentami HBO/Eleven na 6 mies. (strona HBO z 30.11.2026 jej nie pokazuje). Nie ma potwierdzenia, czy oferta nadal obowiązuje według regulaminu - zweryfikować przed podaniem klientowi.",
+    "Streaming: Apple TV - strona vectra.pl/apple-tv (8.12.2026) pokazuje baner '6 mies. w prezencie' (formularz 'Zostaw swój numer i dobierz Apple TV na 6 mies. w prezencie'), a strony ofert 11436/11509/12239 ('1 miesiąc w prezencie') i nazwa regulaminu promocji (JZ26 Apple TV 1M BZ) wskazują 1 miesiąc. Treść regulaminu promocji nie podaje długości prezentu. Cena za 1. miesiąc dodatku nie jest podana (34,99 zł 'od 2 miesiąca'). Regulamin szczegółowy usługi Apple TV (RG27 v1.0, 30.10.2026) nie został wczytany - sprawdzić zasady rezygnacji i zgodność z promocją 'Paczka 2P AT'.",
+    "Plik 'plansze-www-zmiany-w-ofercie-kanalowej.pdf' (vectra.pl/media/pobierz/12481) to skan obrazkowy. Przejrzano OCR pierwszych 6 plansz (m.in. Eurosport 3/4 od 15.09.2026, koniec Dolce Vita TV 31.07.2026). Pozostałe plansze (łącznie 103) nie zostały sprawdzone, więc zmian po wykazie IN01p v1.102 nie można wykluczyć.",
+    "Strona vectra.pl/oferta-telewizja-cyfrowa (8.12.2026): część pozycji listy kanałów (191-kanałowy pakiet) pokazuje się jako niezrenderowane '=B166'-'=B170' (wcześniej '=B137' w 128; '=B137' widać też na innych stronach ofert), więc lista ze strony jest niekompletna; skład oparto na wykazie IN01p."
   ]
 }

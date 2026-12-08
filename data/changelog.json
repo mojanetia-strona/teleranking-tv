@@ -3,6 +3,29 @@
     "data": "2026-12-08",
     "operatorzy": [
       {
+        "operator": "Vectra",
+        "zmiany": [
+          "Streaming Amazon Prime Video: brak -> integracja w dekoderze (logowanie własnym kontem)",
+          "(opis AI) Lista kanałów i liczby pakietów (37/72/128/167/191) na vectra.pl/oferta-telewizja-cyfrowa i vectra.pl/telewizja oraz regulaminy RG02 v3.1 i RG17 v2.1.1 nie zmieniły się. Nie dodano ani nie usunięto żadnego kanału, a w pakietach, dodatkach i FAQ nic nie poprawiano. Źródłom zaktualizowano tylko daty sprawdzenia.",
+          "(opis AI) Amazon Prime Video: strona oferty vectra.pl/oferta/11436 wymienia tę aplikację z nazwy jako dostępną na dekoderze TV Smart 4K BOX. Zmieniono wpis z 'brak' na 'konto' (własne konto, Vectra nie sprzedaje subskrypcji).",
+          "(opis AI) Netflix (vectra.pl/netflix, 8.12.2026): strona nie pokazuje już ceny Black Weeks 29,99 zł, a przy dodatku widać 37,00 zł z dopiskiem 'od 2' i aktywację 0 zł. Wpisu Netflix nie zmieniano, bo pozycję potwierdził człowiek, a źródło jej wprost nie przeczy. Dopisano do 'do_sprawdzenia', żeby zweryfikować przed rozmową z klientem.",
+          "(opis AI) vectra.pl/oferta/11436 podaje, że 'Pakiet Ostry' ma 18 kanałów, a strona Pakietów TV 20. Strona oferty 11733 podaje dla Srebrnego 59 kanałów HD i 52 w TV Smart GO. Apple TV na 11436 to '1 miesiąc w prezencie', co zgadza się z regulaminem. Superoferta 600 Mb/s + 129 kanałów z prezentem HBO/Eleven jest nadal widoczna na stronach z 8.12.2026. Zaktualizowano odpowiednie punkty w 'do_sprawdzenia'.",
+          "(opis AI) Streaming HBO Max: strona vectra.pl/hbo-max (8.12.2026) pokazuje ofertę świąteczną. Standardowy 39,99 zł/mies. z aktywacją 0 zł, Premium 49,99 zł z aktywacją 5 zł. Promocja Black Weeks (29,99 zł przez 12 mies.) nie jest już widoczna. Dodano informację o planie z reklamami, o HBO On Demand dostępnym od 30.11.2025 tylko w aplikacji HBO MAX i o dodatku Pakiet Sport od HBO Max.",
+          "(opis AI) Streaming Apple TV: na vectra.pl/apple-tv nie ma już ceny Black Weeks 29,99 zł. Jest cena stała 34,99 zł/mies. od 2. miesiąca, aktywacja 0 zł, bez zobowiązania. Baner nadal mówi o 6 mies. w prezencie (formularz). Regulamin promocji JZ26 (wczytany ponownie) nie podaje długości prezentu, więc niespójność z ofertami '1 miesiąc' pozostaje.",
+          "(opis AI) Streaming Disney+: strona vectra.pl/disney-plus (8.12.2026) pokazuje dodatek Disney+ Standard 34,99 zł/mies. od 2. miesiąca, aktywacja 0 zł, bez Black Weeks. Oferta 'Tylko online' (3 mies. w prezencie, 65 zł w mies. 1-3) nadal jest widoczna. Na TV Smart 4K BOX aplikację instaluje się z Google Play.",
+          "(opis AI) Streaming CANAL+: strona vectra.pl/canal-plus (8.12.2026) podaje dla Seriali i Filmów 29 zł/mies. z aktywacją 0 zł (wcześniej odczytano 10 zł). Super Sport kosztuje 69 zł od 2. miesiąca (potwierdzają oferty 12239 i 11509). Dodano wymagania techniczne (min. 1 Mb/s, zalecane 8 Mb/s, 25 Mb/s dla UHD), listę urządzeń i zasady dostępu w UE.",
+          "(opis AI) Streaming FILMBOX+ Stream: uzupełniono dostępność (TV Smart 4K BOX, www, aplikacje mobilne, Smart TV Android TV / Tizen 2018+ / webOS 2016+), pobieranie offline, kontrolę rodzicielską, użycie w UE i trzy sposoby aktywacji.",
+          "(opis AI) FAQ: zaktualizowano odpowiedzi o Netflix i Apple TV. Promocja Black Weeks nie jest już widoczna na stronach Vectry, a czas prezentu Apple TV nadal jest niespójny.",
+          "(opis AI) Do sprawdzenia: dodano promocję z strony głównej ('Mundial 30 dni za darmo', dekoder z nagrywarką 12 mies. za 0 zł). Dodano nowe serwisy na vectra.pl/wiecej-rozrywki (TVN24+, GO ON, AXA, Blacknut) oraz nazwy MUSIC TV HD i MUSIC GOLD HD na listach kanałów w miejscu NUTA.TV i NUTA GOLD. Zaktualizowano wpisy o Black Weeks, Apple TV, Disney+, CANAL+ i Pakiecie Sport od HBO Max.",
+          "(opis AI) Źródła: zaktualizowano daty sprawdzenia dla stron i regulaminu odczytanych 8.12.2026."
+        ]
+      }
+    ]
+  },
+  {
+    "data": "2026-12-08",
+    "operatorzy": [
+      {
         "operator": "Play",
         "zmiany": [
           "(opis AI) Netflix: strona play.pl/oferta/play-telewizja potwierdza obecne dane (2 mies. gratis tylko dla Planu Podstawowego przy zakupie Telewizji MAX, potem 37 zł/mies., rezygnacja w dowolnym momencie). Zmian w streamingu nie ma.",
