@@ -1,0 +1,2956 @@
+{
+  "operator": "Toya",
+  "slug": "toya",
+  "sprawdzono": "2026-12-11",
+  "zrodla": [
+    {
+      "id": "s1",
+      "tytul": "Kanały telewizyjne w pakietach TOYA (wykaz z filtrami pakietów)",
+      "url": "https://toya.net.pl/listakanalow",
+      "typ": "strona",
+      "sprawdzono": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "tytul": "Telewizja TOYA: pakiety bazowe, odbiorniki, pakiety premium i tematyczne z cenami",
+      "url": "https://toya.net.pl/telewizja",
+      "typ": "strona",
+      "sprawdzono": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "tytul": "Cennik i regulamin promocji „35 lat TOYA” (35LT_040), solo, Łódź i miasta",
+      "url": "https://toya.net.pl/dokumenty/pobierz/cennik-i-regulamin-promocji-35-lat-toya-solo-lodz--miasta",
+      "typ": "regulamin",
+      "sprawdzono": "2026-12-11"
+    },
+    {
+      "id": "s4",
+      "tytul": "Usługa Multiroom",
+      "url": "https://toya.net.pl/multiroom",
+      "typ": "strona",
+      "sprawdzono": "2026-12-11"
+    },
+    {
+      "id": "s5",
+      "tytul": "Pakiety Max (HBO, HBO Max)",
+      "url": "https://toya.net.pl/max",
+      "typ": "strona",
+      "sprawdzono": "2026-12-11"
+    },
+    {
+      "id": "s6",
+      "tytul": "Pakiety CANAL+",
+      "url": "https://toya.net.pl/canal-plus",
+      "typ": "strona",
+      "sprawdzono": "2026-12-11"
+    },
+    {
+      "id": "s7",
+      "tytul": "Aplikacja TOYA GO",
+      "url": "https://toya.net.pl/toyago",
+      "typ": "strona",
+      "sprawdzono": "2026-12-11"
+    }
+  ],
+  "podsumowanie": "TOYA (Łódź i okolice) sprzedaje telewizję kablową w swojej sieci, także bez Internetu. Cztery kumulatywne pakiety bazowe: Naziemny+ (34 kanały), Oszczędny (89), Wygodny (138), Bogaty (195). Do każdego można dokupić pakiety premium (Eleven, Extra, CANAL+, Max z HBO Max) i tematyczne. Odbiornik jest płatny osobno, w cenie jest aplikacja TOYA GO.",
+  "technologie": [
+    {
+      "nazwa": "DVB-C (kablówka)",
+      "opis": "Telewizja w sieci koncentrycznej TOYA, odbiornik HD/4K/4K+/MAXX 4K albo moduł CI+.",
+      "zrodla": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "nazwa": "IPTV",
+      "opis": "W sieci światłowodowej (GPON/IPTV) odbiornik HD ma funkcje interaktywne 3G.",
+      "zrodla": [
+        "s4"
+      ]
+    }
+  ],
+  "pakiety": [
+    {
+      "id": "toya-naziemny",
+      "nazwa": "Naziemny+",
+      "rodzaj": "podstawowy",
+      "liczba_kanalow": 34,
+      "liczba_kanalow_hd": 33,
+      "zawiera_pakiet": null,
+      "opis": "Najmniejszy pakiet: kanały ogólnodostępne naziemnej telewizji cyfrowej i kanały TOYA.",
+      "warunki": "Telewizja kablowa w sieci TOYA. Pakiety są kumulatywne. Odbiornik płatny osobno (HD/4K/4K+/CI+ 5 zł/mies., MAXX 4K 10 zł/mies. w promocji 35 lat TOYA). Na stronie nie ma tego pakietu w promocji dla nowych abonentów.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-oszczedny",
+      "nazwa": "Oszczędny",
+      "rodzaj": "podstawowy",
+      "liczba_kanalow": 89,
+      "liczba_kanalow_hd": 83,
+      "zawiera_pakiet": "toya-naziemny",
+      "opis": "Podstawowy pakiet bazowy telewizji kablowej TOYA.",
+      "warunki": "Telewizja kablowa w sieci TOYA. Pakiety są kumulatywne. Odbiornik płatny osobno (HD/4K/4K+/CI+ 5 zł/mies., MAXX 4K 10 zł/mies. w promocji 35 lat TOYA).",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "toya-wygodny",
+      "nazwa": "Wygodny",
+      "rodzaj": "rozszerzony",
+      "liczba_kanalow": 138,
+      "liczba_kanalow_hd": 129,
+      "zawiera_pakiet": "toya-oszczedny",
+      "opis": "Średni pakiet bazowy: m.in. TVN24, Discovery, Polsat Sport 1 i 3, Eurosport 1, Disney Channel.",
+      "warunki": "Telewizja kablowa w sieci TOYA. Pakiety są kumulatywne. Odbiornik płatny osobno (HD/4K/4K+/CI+ 5 zł/mies., MAXX 4K 10 zł/mies. w promocji 35 lat TOYA).",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "toya-bogaty",
+      "nazwa": "Bogaty",
+      "rodzaj": "rozszerzony",
+      "liczba_kanalow": 195,
+      "liczba_kanalow_hd": 173,
+      "zawiera_pakiet": "toya-wygodny",
+      "opis": "Największy pakiet bazowy: m.in. Polsat Sport 2, Eurosport 2-4, CANAL+ Sport 5, Eleven Sports 1-4, Polsat Film.",
+      "warunki": "Telewizja kablowa w sieci TOYA. Pakiety są kumulatywne. Odbiornik płatny osobno (HD/4K/4K+/CI+ 5 zł/mies., MAXX 4K 10 zł/mies. w promocji 35 lat TOYA).",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "kanaly": [
+    {
+      "nazwa": "TVP1",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP2",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TOYA",
+      "kategoria": "regionalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TOYA VOD",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "TV Puls",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TV Puls 2",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "ZOOM",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN 7",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TTV",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Metro",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Kultura",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Historia",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Dokument",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Rozrywka",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Info",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP3",
+      "kategoria": "regionalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Nowa TV",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TV4",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Super Polsat",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TV6",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Fokus TV",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "WP",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat News",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat News 2",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Biznes24",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN24",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN24 BiS",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Discovery Channel",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN Turbo",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Play",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Motowizja",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN Style",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TLC",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "HGTV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Food Network",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "CANAL+ KUCHNIA",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Cafe",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "CANAL+ DOMO",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Wydarzenia 24",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat News Polityka",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "News 24",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Newsmax Polska",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Antena",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Kabaret TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "English Club TV",
+      "kategoria": "zagraniczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Zero",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Studiomed TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TV Regio",
+      "kategoria": "regionalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVS",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d"
+    },
+    {
+      "nazwa": "HBO",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-max-standard; dodatek: toya-maxpak-standard; dodatek: toya-max-premium; dodatek: toya-maxpak-premium, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "HBO2",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-max-standard; dodatek: toya-maxpak-standard; dodatek: toya-max-premium; dodatek: toya-maxpak-premium, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "HBO3",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-max-standard; dodatek: toya-maxpak-standard; dodatek: toya-max-premium; dodatek: toya-maxpak-premium, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "CANAL+ 360",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra; dodatek: toya-canal-seriale-filmy"
+    },
+    {
+      "nazwa": "CANAL+ 4K Ultra",
+      "kategoria": "filmy i seriale",
+      "jakosc": "4K",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ PREMIUM",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra; dodatek: toya-canal-seriale-filmy"
+    },
+    {
+      "nazwa": "CANAL+ FILM",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra; dodatek: toya-canal-seriale-filmy"
+    },
+    {
+      "nazwa": "CANAL+ 1",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra; dodatek: toya-canal-seriale-filmy"
+    },
+    {
+      "nazwa": "CANAL+ SERIALE",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra; dodatek: toya-canal-seriale-filmy"
+    },
+    {
+      "nazwa": "CANAL+ DOKUMENT",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra; dodatek: toya-canal-seriale-filmy"
+    },
+    {
+      "nazwa": "CANAL+ SPORT",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ SPORT 2",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ SPORT 3",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ SPORT 4",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ SPORT 6",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ SPORT 7",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 1",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 2",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 3",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 4",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 5",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 6",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ EXTRA 7",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "CANAL+ NOW",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-canal-ultra"
+    },
+    {
+      "nazwa": "FILMBOX+ hits",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-filmbox-plus, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FILMBOX+ comedy",
+      "kategoria": "filmy i seriale",
+      "jakosc": "SD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-filmbox-plus, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FILMBOX+ action",
+      "kategoria": "filmy i seriale",
+      "jakosc": "SD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-filmbox-plus, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FILMBOX+ emotion",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-filmbox-plus, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FILMBOX+ festival",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-filmbox-plus, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Cinemax",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-extra; dodatek: toya-maxpak-standard; dodatek: toya-maxpak-premium; dodatek: toya-cinemax, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Cinemax 2",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-extra; dodatek: toya-maxpak-standard; dodatek: toya-maxpak-premium; dodatek: toya-cinemax, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Alfa TVP",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Nauka",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Kobieta",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Polonia",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "TVP",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d"
+    },
+    {
+      "nazwa": "TVP Seriale",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Paramount Network",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "ale kino+",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Novelas+",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Viasat Epic Drama",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVN Fabula",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d"
+    },
+    {
+      "nazwa": "Warner TV",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FILMBOX+ one",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "stopklatka tv",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Kino Polska",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat 2",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Film",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Film 2",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Seriale",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Rodzina",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FilmMania",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "AMC",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "BBC First",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-extra, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "SciFi",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "13 Ulica",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Tele 5",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d"
+    },
+    {
+      "nazwa": "Polonia 1",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d"
+    },
+    {
+      "nazwa": "SHOW TV",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Short TV",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Filmax",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Romance TV",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Comedy Central",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Comedy Central Extra",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FX",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FX Comedy",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Reality",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat X",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "AXN",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "AXN WHITE",
+      "kategoria": "filmy i seriale",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "AXN BLACK",
+      "kategoria": "filmy i seriale",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "AXN Spin",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "InUltra",
+      "kategoria": "lifestyle",
+      "jakosc": "4K",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "FunBox",
+      "kategoria": "lifestyle",
+      "jakosc": "4K",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Ultra TV 4K",
+      "kategoria": "lifestyle",
+      "jakosc": "4K",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Love Nature 4K",
+      "kategoria": "dokumentalne",
+      "jakosc": "4K",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Discovery Turbo Xtra",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Discovery Science",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Discovery life",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Discovery Historia",
+      "kategoria": "dokumentalne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Animal Planet",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-extra, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Viasat Nature",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "PLANETE+",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "ID Investigation Discovery",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Viasat True Crime",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "History",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "HISTORY2",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "National Geographic",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "National Geographic Wild",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Nat Geo People",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Viasat Explore",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Viasat History",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Adventure",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "HOME TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Remonty TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "CI Polsat",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Doku",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Travel Channel",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "BBC Earth",
+      "kategoria": "dokumentalne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "BBC Brit",
+      "kategoria": "filmy i seriale",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "BBC Lifestyle",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "E!",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Active Family",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "CTV - DLA CIEBIE",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Dolce Vita",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Stargaze TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Fashion TV",
+      "kategoria": "lifestyle",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Polsat Sport 1",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Sport 2",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Sport 3",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eurosport 1",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eurosport 2",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eurosport 3",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eurosport 4",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 2d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVP Sport",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "CANAL+ SPORT 5",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eleven Sports 1 4K",
+      "kategoria": "sportowe",
+      "jakosc": "4K",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Eleven Sports 1",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eleven Sports 2",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eleven Sports 3",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eleven Sports 4",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Golf Zone",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "FightBox",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-sport-plus, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Sport Fight",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Extreme Channel",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Games",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Gametoon",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "E-SPORT",
+      "kategoria": "sportowe",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Disney XD",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Disney Junior",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Disney Channel",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Cartoon Network",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Cartoonito",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "MiniMini+",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "teleTOON+",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Da Vinci",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Nickelodeon",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Nick Jr.",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Nicktoons",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TeenNick",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat JimJam",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d"
+    },
+    {
+      "nazwa": "TVP ABC",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Top KIDS",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "JUNIOR MUSIC",
+      "kategoria": "dla dzieci",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "4Fun Kids",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "BBC Cbeebies",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Duck TV",
+      "kategoria": "dla dzieci",
+      "jakosc": "SD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-pociecha, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Pogoda 24",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TVC",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d"
+    },
+    {
+      "nazwa": "TV Trwam",
+      "kategoria": "ogólne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "TBN",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Daystar",
+      "kategoria": "ogólne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "XTREME TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TV Okazje",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "13.TV",
+      "kategoria": "lifestyle",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "TV Republika",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "wPolsce24",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "MTV Polska",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "V90",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "MIXTAPE",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polsat Music",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "STARS.TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Power TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "NUTA.TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "NUTA GOLD",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Szlagier TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "4Fun Dance",
+      "kategoria": "muzyczne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "4Fun.tv",
+      "kategoria": "muzyczne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Disco Polo Music",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Polo TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "VOX Music TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "ESKA TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Eska ROCK TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "ESKA TV EXTRA",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Music Box",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Kino Polska Muzyka",
+      "kategoria": "muzyczne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Jazz TV",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "iConcerts",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-extra; dodatek: toya-koneser, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Loud",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-koneser, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Juicebox",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-koneser, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "C Music",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-koneser, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Classica",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-koneser, catch-up 7d, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Retro",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-koneser, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "DJAZZ.tv",
+      "kategoria": "muzyczne",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-koneser, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "BBC News",
+      "kategoria": "zagraniczne",
+      "jakosc": "SD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-extra, dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "SKY News",
+      "kategoria": "zagraniczne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "CNN",
+      "kategoria": "zagraniczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "France 24",
+      "kategoria": "zagraniczne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Bloomberg",
+      "kategoria": "zagraniczne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Deutsche Welle",
+      "kategoria": "zagraniczne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "FREEDOM",
+      "kategoria": "ogólne",
+      "jakosc": "SD",
+      "pakiety": [
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": "dostępny w TOYA GO"
+    },
+    {
+      "nazwa": "Playboy",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    },
+    {
+      "nazwa": "Brazzers TV Europe",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-nocny"
+    },
+    {
+      "nazwa": "Dorcel TV",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-nocny"
+    },
+    {
+      "nazwa": "Dorcel XXX",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-nocny"
+    },
+    {
+      "nazwa": "Hustler",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-nocny"
+    },
+    {
+      "nazwa": "PRIVATE",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-nocny"
+    },
+    {
+      "nazwa": "Redlight",
+      "kategoria": "dla dorosłych",
+      "jakosc": "HD",
+      "pakiety": [],
+      "uwagi": "dodatek: toya-nocny"
+    },
+    {
+      "nazwa": "TOYAcyfrowa Info",
+      "kategoria": "informacyjne",
+      "jakosc": "HD",
+      "pakiety": [
+        "toya-naziemny",
+        "toya-oszczedny",
+        "toya-wygodny",
+        "toya-bogaty"
+      ],
+      "uwagi": ""
+    }
+  ],
+  "dodatki": [
+    {
+      "id": "toya-eleven",
+      "nazwa": "ELEVEN",
+      "rodzaj": "sport",
+      "zawartosc": "5 kanałów: Eleven Sports 1 4K, Eleven Sports 1, Eleven Sports 2, Eleven Sports 3, Eleven Sports 4",
+      "kanaly": [
+        "Eleven Sports 1 4K",
+        "Eleven Sports 1",
+        "Eleven Sports 2",
+        "Eleven Sports 3",
+        "Eleven Sports 4"
+      ],
+      "warunki": "19,90 zł/mies. z zobowiązaniem 12 mies. (cena regularna 25 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-extra",
+      "nazwa": "Extra",
+      "rodzaj": "inny",
+      "zawartosc": "8 kanałów: BBC News, Cinemax, Cinemax 2, BBC First, Animal Planet, ID Investigation Discovery, HISTORY2, iConcerts",
+      "kanaly": [
+        "BBC News",
+        "Cinemax",
+        "Cinemax 2",
+        "BBC First",
+        "Animal Planet",
+        "ID Investigation Discovery",
+        "HISTORY2",
+        "iConcerts"
+      ],
+      "warunki": "16,90 zł/mies. z zobowiązaniem 12 mies. (cena regularna 20 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-canal-ultra",
+      "nazwa": "CANAL+ ULTRA",
+      "rodzaj": "premium",
+      "zawartosc": "21 kanałów: CANAL+ NOW, CANAL+ 360, CANAL+ 4K Ultra, CANAL+ PREMIUM, CANAL+ FILM, CANAL+ 1, CANAL+ SERIALE, CANAL+ DOKUMENT, CANAL+ SPORT, CANAL+ SPORT 2, CANAL+ SPORT 3, CANAL+ SPORT 4, CANAL+ SPORT 6, CANAL+ SPORT 7, CANAL+ EXTRA 1, CANAL+ EXTRA 2, CANAL+ EXTRA 3, CANAL+ EXTRA 4, CANAL+ EXTRA 5, CANAL+ EXTRA 6, CANAL+ EXTRA 7",
+      "kanaly": [
+        "CANAL+ NOW",
+        "CANAL+ 360",
+        "CANAL+ 4K Ultra",
+        "CANAL+ PREMIUM",
+        "CANAL+ FILM",
+        "CANAL+ 1",
+        "CANAL+ SERIALE",
+        "CANAL+ DOKUMENT",
+        "CANAL+ SPORT",
+        "CANAL+ SPORT 2",
+        "CANAL+ SPORT 3",
+        "CANAL+ SPORT 4",
+        "CANAL+ SPORT 6",
+        "CANAL+ SPORT 7",
+        "CANAL+ EXTRA 1",
+        "CANAL+ EXTRA 2",
+        "CANAL+ EXTRA 3",
+        "CANAL+ EXTRA 4",
+        "CANAL+ EXTRA 5",
+        "CANAL+ EXTRA 6",
+        "CANAL+ EXTRA 7"
+      ],
+      "warunki": "75 zł/mies. z zobowiązaniem 12 mies.; zawiera serwis streamingowy CANAL+. Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "id": "toya-canal-seriale-filmy",
+      "nazwa": "CANAL+ Seriale i Filmy",
+      "rodzaj": "filmowy",
+      "zawartosc": "6 kanałów: CANAL+ 360, CANAL+ PREMIUM, CANAL+ FILM, CANAL+ 1, CANAL+ SERIALE, CANAL+ DOKUMENT",
+      "kanaly": [
+        "CANAL+ 360",
+        "CANAL+ PREMIUM",
+        "CANAL+ FILM",
+        "CANAL+ 1",
+        "CANAL+ SERIALE",
+        "CANAL+ DOKUMENT"
+      ],
+      "warunki": "25 zł/mies. z zobowiązaniem 12 mies.; zawiera serwis streamingowy CANAL+. Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "id": "toya-max-standard",
+      "nazwa": "Max Standard",
+      "rodzaj": "filmowy",
+      "zawartosc": "3 kanałów: HBO, HBO2, HBO3",
+      "kanaly": [
+        "HBO",
+        "HBO2",
+        "HBO3"
+      ],
+      "warunki": "36 zł/mies. z zobowiązaniem 12 mies.; kanały HBO + HBO Max (plan standard). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "toya-maxpak-standard",
+      "nazwa": "Maxpak Standard",
+      "rodzaj": "filmowy",
+      "zawartosc": "5 kanałów: HBO, HBO2, HBO3, Cinemax, Cinemax 2",
+      "kanaly": [
+        "HBO",
+        "HBO2",
+        "HBO3",
+        "Cinemax",
+        "Cinemax 2"
+      ],
+      "warunki": "46 zł/mies. z zobowiązaniem 12 mies.; HBO + Cinemax + HBO Max (plan standard). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "toya-max-premium",
+      "nazwa": "Max Premium",
+      "rodzaj": "filmowy",
+      "zawartosc": "3 kanałów: HBO, HBO2, HBO3",
+      "kanaly": [
+        "HBO",
+        "HBO2",
+        "HBO3"
+      ],
+      "warunki": "45 zł/mies. z zobowiązaniem 12 mies.; kanały HBO + HBO Max (plan premium). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "toya-maxpak-premium",
+      "nazwa": "Maxpak Premium",
+      "rodzaj": "filmowy",
+      "zawartosc": "5 kanałów: HBO, HBO2, HBO3, Cinemax, Cinemax 2",
+      "kanaly": [
+        "HBO",
+        "HBO2",
+        "HBO3",
+        "Cinemax",
+        "Cinemax 2"
+      ],
+      "warunki": "55 zł/mies. z zobowiązaniem 12 mies.; HBO + Cinemax + HBO Max (plan premium). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "toya-filmbox-plus",
+      "nazwa": "Filmbox Plus",
+      "rodzaj": "filmowy",
+      "zawartosc": "5 kanałów: FILMBOX+ hits, FILMBOX+ comedy, FILMBOX+ action, FILMBOX+ emotion, FILMBOX+ festival",
+      "kanaly": [
+        "FILMBOX+ hits",
+        "FILMBOX+ comedy",
+        "FILMBOX+ action",
+        "FILMBOX+ emotion",
+        "FILMBOX+ festival"
+      ],
+      "warunki": "14,90 zł/mies. z zobowiązaniem 12 mies. (cena regularna 20 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-sport-plus",
+      "nazwa": "Sport Plus",
+      "rodzaj": "sport",
+      "zawartosc": "5 kanałów: Polsat Sport 2, Eurosport 2, CANAL+ SPORT 5, FightBox, Polsat Sport Fight",
+      "kanaly": [
+        "Polsat Sport 2",
+        "Eurosport 2",
+        "CANAL+ SPORT 5",
+        "FightBox",
+        "Polsat Sport Fight"
+      ],
+      "warunki": "7 zł/mies. z zobowiązaniem 12 mies. (cena regularna 10 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-cinemax",
+      "nazwa": "CINEMAX",
+      "rodzaj": "filmowy",
+      "zawartosc": "2 kanałów: Cinemax, Cinemax 2",
+      "kanaly": [
+        "Cinemax",
+        "Cinemax 2"
+      ],
+      "warunki": "13 zł/mies. z zobowiązaniem 12 mies. (cena regularna 20 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-nocny",
+      "nazwa": "Nocny",
+      "rodzaj": "erotyczny",
+      "zawartosc": "6 kanałów: Brazzers TV Europe, Dorcel TV, Dorcel XXX, Hustler, PRIVATE, Redlight",
+      "kanaly": [
+        "Brazzers TV Europe",
+        "Dorcel TV",
+        "Dorcel XXX",
+        "Hustler",
+        "PRIVATE",
+        "Redlight"
+      ],
+      "warunki": "19,90 zł/mies. z zobowiązaniem 12 mies. (cena regularna 30 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-pociecha",
+      "nazwa": "Pociecha",
+      "rodzaj": "dziecięcy",
+      "zawartosc": "9 kanałów: Cartoonito, Da Vinci, Nickelodeon, Nick Jr., Nicktoons, Top KIDS, JUNIOR MUSIC, BBC Cbeebies, Duck TV",
+      "kanaly": [
+        "Cartoonito",
+        "Da Vinci",
+        "Nickelodeon",
+        "Nick Jr.",
+        "Nicktoons",
+        "Top KIDS",
+        "JUNIOR MUSIC",
+        "BBC Cbeebies",
+        "Duck TV"
+      ],
+      "warunki": "12 zł/mies. z zobowiązaniem 12 mies. (cena regularna 20 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "toya-koneser",
+      "nazwa": "Koneser",
+      "rodzaj": "inny",
+      "zawartosc": "7 kanałów: iConcerts, Loud, Juicebox, C Music, Classica, Retro, DJAZZ.tv",
+      "kanaly": [
+        "iConcerts",
+        "Loud",
+        "Juicebox",
+        "C Music",
+        "Classica",
+        "Retro",
+        "DJAZZ.tv"
+      ],
+      "warunki": "14 zł/mies. z zobowiązaniem 12 mies. (cena regularna 20 zł). Można zamówić do każdego pakietu bazowego.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "streaming": [
+    {
+      "serwis": "HBO Max",
+      "wariant": "Max Standard / Max Premium",
+      "dostepnosc": "jako płatny dodatek",
+      "typ": "platny",
+      "krotko": "od 36 zł/mies.",
+      "uwaga": "Z kanałami HBO; Premium 45 zł, z Cinemax 46/55 zł",
+      "cena": "Max Standard 36 zł/mies., Max Premium 45 zł/mies., Maxpak Standard 46 zł/mies., Maxpak Premium 55 zł/mies., zobowiązanie 12 mies.; po okresie bez zmian przy cyklicznym przedłużaniu, inaczej +4 zł (Standard) / +5 zł (Premium).",
+      "zasady": "Do każdego pakietu bazowego, także dla samego Internetu TOYAnet. Standard: 2 urządzenia jednocześnie, Full HD; Premium: 4 urządzenia, 4K i Dolby Atmos. Rejestracja w eBOA.",
+      "opis": "",
+      "zrodla": [
+        "s5",
+        "s2"
+      ]
+    },
+    {
+      "serwis": "CANAL+ online",
+      "wariant": "CANAL+ ULTRA / CANAL+ Seriale i Filmy",
+      "dostepnosc": "jako płatny dodatek",
+      "typ": "platny",
+      "krotko": "od 25 zł/mies.",
+      "uwaga": "ULTRA 75 zł z kanałami sportowymi",
+      "cena": "CANAL+ Seriale i Filmy 25 zł/mies., CANAL+ ULTRA 75 zł/mies., zobowiązanie 12 mies.; po okresie bez zmian przy cyklicznym przedłużaniu, inaczej +4 zł.",
+      "zasady": "Do każdego pakietu bazowego. Serwis streamingowy CANAL+ w cenie pakietu, 2 strumienie jednocześnie, rejestracja w eBOA. CANAL+ 4K tylko w odbiorniku 4K (nie w module CI+).",
+      "opis": "",
+      "zrodla": [
+        "s6",
+        "s2"
+      ]
+    },
+    {
+      "serwis": "Eleven Sports",
+      "wariant": "",
+      "dostepnosc": "jako płatny dodatek",
+      "typ": "platny",
+      "krotko": "19,90 zł/mies.",
+      "uwaga": "W pakiecie Bogaty w cenie",
+      "cena": "19,90 zł/mies. z zobowiązaniem 12 mies. (cena regularna 25 zł); kanały Eleven Sports 1-4 w cenie pakietu Bogaty.",
+      "zasady": "Kanały linearne w odbiorniku i w TOYA GO.",
+      "opis": "",
+      "zrodla": [
+        "s2",
+        "s1"
+      ]
+    },
+    {
+      "serwis": "FilmBox+",
+      "wariant": "Filmbox Plus",
+      "dostepnosc": "jako płatny dodatek",
+      "typ": "platny",
+      "krotko": "14,90 zł/mies.",
+      "uwaga": "5 kanałów FilmBox+",
+      "cena": "14,90 zł/mies. z zobowiązaniem 12 mies. (cena regularna 20 zł); po okresie bez zmian przy cyklicznym przedłużaniu, inaczej +5,10 zł.",
+      "zasady": "Pakiet kanałów FILMBOX+ do każdego pakietu bazowego.",
+      "opis": "",
+      "zrodla": [
+        "s2"
+      ]
+    }
+  ],
+  "multiroom": {
+    "dostepny": true,
+    "max_odbiornikow": null,
+    "jak_dziala": "Kolejny odbiornik cyfrowy z tymi samymi kanałami: odbiornik HD lub 4K 10 zł/mies., 4K+ 15 zł/mies. (umowa na 12 lub 24 mies.). Bez opłaty: kanały naziemne (MUX) na kolejnych telewizorach (nie w GPON/IPTV) i aplikacja TOYA GO.",
+    "co_na_kolejnych_tv": "Wszystkie programy z posiadanego pakietu.",
+    "uwagi": "Limit liczby odbiorników niepodany.",
+    "zrodla": [
+      "s4"
+    ]
+  },
+  "sprzet_i_funkcje": {
+    "dekodery": [
+      {
+        "nazwa": "Odbiornik HD / 4K / 4K+ / moduł CI+",
+        "opis": "5 zł/mies. w promocji 35 lat TOYA (cena cennikowa 10 zł)."
+      },
+      {
+        "nazwa": "MAXX 4K",
+        "opis": "Android TV, VOD i serwisy streamingowe; 10 zł/mies. w promocji (cennik 20 zł)."
+      }
+    ],
+    "aplikacja": {
+      "nazwa": "TOYA GO",
+      "urzadzenia": "telefon, tablet, komputer, przeglądarka go.toya.net.pl",
+      "ile_urzadzen_jednoczesnie": "",
+      "uwagi": "157 kanałów poza domem w PL/UE, catch-up do 7 dni, start over."
+    },
+    "smart_tv_bez_dekodera": "Moduł CI+ w gnieździe telewizora (5 zł/mies.).",
+    "nagrywanie": "",
+    "cofanie_i_ogladanie_od_poczatku": "Catch-up do 7 dni wstecz na wybranych kanałach (2 dni na części kanałów TVP i TVN), start over.",
+    "vod": "TOYA VOD, Free VOD w odbiornikach 3G/MAXX.",
+    "zrodla": [
+      "s2",
+      "s7",
+      "s1"
+    ]
+  },
+  "warunki_ogolne": [
+    "Telewizja dostępna tylko w zasięgu sieci TOYA; można ją kupić bez Internetu.",
+    "Pakiety bazowe są kumulatywne: Naziemny+ < Oszczędny < Wygodny < Bogaty.",
+    "Promocja 35 lat TOYA (Łódź i okolice, do 31.01.2027): 24 mies.: 35 zł przez 6 mies., potem 35,90 / 60,90 / 70,90 zł; 12 mies.: 35,90 / 60,90 / 70,90 zł (ceny po rabacie 10 zł za zgody i e-fakturę).",
+    "Odbiornik płatny osobno: 5 zł/mies. (MAXX 4K 10 zł).",
+    "Dom: +15 zł/mies. utrzymanie łącza; instalacja 29 zł w bloku, 149 zł w domu; aktywacja 19,90 zł (24 mies.) / 29,90 zł (12 mies.)."
+  ],
+  "faq": [
+    {
+      "pytanie": "Czy mogę mieć telewizję TOYA bez Internetu?",
+      "odpowiedz": "Tak, jeśli adres jest w zasięgu sieci TOYA.",
+      "zrodla": [
+        "s2"
+      ]
+    },
+    {
+      "pytanie": "Ile kosztuje drugi telewizor?",
+      "odpowiedz": "Multiroom: odbiornik HD lub 4K 10 zł/mies., 4K+ 15 zł/mies. Kanały naziemne na kolejnym telewizorze bez opłaty.",
+      "zrodla": [
+        "s4"
+      ]
+    },
+    {
+      "pytanie": "Czy jest HBO Max?",
+      "odpowiedz": "Tak, w płatnych pakietach Max (od 36 zł/mies.) razem z kanałami HBO.",
+      "zrodla": [
+        "s5"
+      ]
+    },
+    {
+      "pytanie": "Gdzie jest Eleven Sports?",
+      "odpowiedz": "W pakiecie Bogaty w cenie, w niższych jako dodatek ELEVEN 19,90 zł/mies.",
+      "zrodla": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "do_sprawdzenia": [
+    "Kategorie kanałów przypisane według numeracji i nazw (strona TOYA nie podaje kategorii w wykazie).",
+    "Ceny pakietów dodatkowych z promocji z zobowiązaniem 12 mies.; inne obszary TOYA mogą mieć inne promocje."
+  ]
+}

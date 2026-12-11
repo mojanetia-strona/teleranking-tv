@@ -15,7 +15,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "public"
 
 # Kolejność przy remisie (zasada biznesowa): Netia, T-Mobile, pozostali, INEA na końcu.
-KOLEJNOSC = ["netia", "t-mobile", "orange", "play", "plus", "vectra", "inea"]
+KOLEJNOSC = ["netia", "t-mobile", "orange", "play", "plus", "vectra", "toya", "inea"]
 
 # Warianty (linie) oferty: pakiety bazowe od najmniejszego. Pozostałe pakiety/dodatki z listy "dodatki"
 # działają jako dodatki. Czego nie ma w żadnej linii ani w dodatkach, nie pokazujemy klientom.
@@ -29,6 +29,7 @@ LINIE = {
         {"id": "kablowa", "nazwa": "Telewizja kablowa", "bazowe": ["vectra-stalowy", "vectra-srebrny", "vectra-zloty", "vectra-platynowy", "vectra-super-film-sport"]},
         {"id": "smart", "nazwa": "TV Smart (przez internet)", "bazowe": ["vectra-smart-start", "vectra-smart-standard", "vectra-smart-max"]},
     ],
+    "toya": [{"id": "tv", "nazwa": "Telewizja TOYA", "bazowe": ["toya-naziemny", "toya-oszczedny", "toya-wygodny", "toya-bogaty"]}],
     "inea": [
         {"id": "gpon", "nazwa": "Światłowód (HIWAY)", "bazowe": ["inea-start-regio", "inea-classic", "inea-extra"],
          "dodatki_pakiety": ["inea-film", "inea-kids", "inea-sport", "inea-document", "inea-eleven", "inea-eurosport", "inea-play"]},
